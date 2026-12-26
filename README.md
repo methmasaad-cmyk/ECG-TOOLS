@@ -4,7 +4,8 @@ An offline, single-file interactive ECG learning tool for medical students: basi
 
 ## How to use
 Download the apk file and install it.
-apk:
+apk: https://github.com/methmasaad-cmyk/ECG-TOOLS/releases/tag/2.0
+
 or copy this link in your browser and add it to your home screen "works on iphone" :
 https://methmasaad-cmyk.github.io/ECG-TOOLS/
 
