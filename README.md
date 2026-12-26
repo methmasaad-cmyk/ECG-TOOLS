@@ -3,7 +3,7 @@
 An offline, single-file interactive ECG learning tool for medical students: basics, 3D heart, clinical cases, simulator, quiz and quick reference.
 
 ## How to use
-Download the HTML file and open it in a browser.
+Download the apk file and install it.
 
 ## License
 - **Source code:** MIT, see [LICENSE](LICENSE).
