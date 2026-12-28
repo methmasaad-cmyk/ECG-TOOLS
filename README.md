@@ -7,12 +7,12 @@ An offline, single-file interactive ECG learning tool for medical students: basi
 The platform is an interactive, offline-ready ECG learning environment designed for medical students to learn ECG interpretation through fundamentals, clinical cases, simulation, and assessment.
 The website identifies the following main sections:
 ## 1. Dashboard
-Central learning dashboard.
-Quick access to all educational modules.
-Overview of the platform's learning sections.
-Navigation between fundamentals, systematic interpretation, clinical cases, simulator, quiz, and reference.
-Progress indicator for clinical cases (50 cases).
-Mobile-friendly navigation.
+- **Central learning dashboard.
+- **Quick access to all educational modules.
+- **Overview of the platform's learning sections.
+- **Navigation between fundamentals, systematic interpretation, clinical cases, simulator, quiz, and reference.
+- **Progress indicator for clinical cases (50 cases).
+- **Mobile-friendly navigation.
 <img width="1920" height="1200" alt="1001493831" src="https://github.com/user-attachments/assets/160de37d-6b0c-4eb5-bdc7-800d28ab92dd" />
 
 ## 2. ECG Fundamentals — 5 learning modules
