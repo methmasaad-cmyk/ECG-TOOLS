@@ -1,7 +1,8 @@
 # ECG Tool by Medical Tools
 
 An offline, single-file interactive ECG learning tool for medical students: basics, 3D heart, clinical cases, simulator, quiz and quick reference.
-<img width="7673" height="4320" alt="1001493849" src="https://github.com/user-attachments/assets/ab217b27-995e-43a0-96c3-d8572ec43f0a" />
+<img width="4000" height="2252" alt="1001493929" src="https://github.com/user-attachments/assets/84ac9032-2ea7-41da-bc0d-ea8c974dbcb0" />
+
 
 
 The platform is an interactive, offline-ready ECG learning environment designed for medical students to learn ECG interpretation through fundamentals, clinical cases, simulation, and assessment.
