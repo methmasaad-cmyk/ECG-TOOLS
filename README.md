@@ -100,7 +100,7 @@ A convenient ECG reference section for rapid revision.
 
 ## How to use
 Download the apk file and install it.
-apk: https://github.com/methmasaad-cmyk/ECG-TOOLS/releases/tag/3.0
+apk: https://github.com/methmasaad-cmyk/ECG-TOOLS/releases/tag/4.0
 
 or copy this link in your browser and add it to your home screen "works on iphone" :
 https://methmasaad-cmyk.github.io/ECG-TOOLS/
