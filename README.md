@@ -6,20 +6,21 @@
   <p><b>by medical tools</b></p>
 </div>
 <div align="center">
-  <h3>📸 Screenshots Gallery</h3>
+  <h3> All informations 📃 </h3>
   <p>Swipe horizontally to explore</p>
 </div>
 
 <div style="display: flex; overflow-x: auto; gap: 15px; padding: 15px;">
-  <img width="200<img width="200" height="200" alt="1001494476" src="https://github.com/user-attachments/assets/a41ab9a5-ab0e-49fd-bada-216772e703a2" />
-00" height="200" alt="1001494461" src="https://github.com/user-attachments/assets/defedb8a-ff81-4a21-a0cd-7129e99ccdaf" />
-<img width="200<img width="200<img width="5000" height="5000" alt="1001494471" src="https://github.com/user-attachments/assets/ac592b52-caac-47dc-90ee-ebcf1c594cbf" />
-" height="200" alt="1001494454" src="https://github.com/user-attachments/assets/84e8f5fc-ea64-43dd-ae09-46acbc5a5245" />
-" height="200<img width="200" height="200" alt="1001494481" src="https://github.com/user-attachments/assets/c6dff7be-82c1-4e0e-995f-58bc8d393344" />
-" alt="1001494466" src="https://github.com/user-attachments/assets/8721b6b7-9623-4e3e-a470-dbd48242f599" />
-<img width="200" height="200" alt="1001494449" src="https://github.com/user-attachments/assets/10e0dfd9-f12b-4ee7-983c-d43ba47ec3c6" />
+  <img width="5000" height="5000" alt="1001494471" src="https://github.com/user-attachments/assets/e741aa94-646e-4c9d-bb6d-31d4264023df" />
+<img width="5000" height="5000" alt="1001494476" src="https://github.com/user-attachments/assets/4a40fa4b-cbdd-4777-9f71-574dcf70fc9d" />
+<img width="3000" height="3000" alt="1001494481" src="https://github.com/user-attachments/assets/d8eb77c5-fdfd-48d3-8abe-1d4d97c419e7" />
+<img width="5000" height="5000" alt="1001494454" src="https://github.com/user-attachments/assets/b61d20ce-8c33-48a3-9fbb-2a48cfaacdad" />
+<img width="5000" height="5000" alt="1001494461" src="https://github.com/user-attachments/assets/56e80e91-fa0a-480c-8f00-e3b99269b0ca" />
+<img width="5000" height="5000" alt="1001494466" src="https://github.com/user-attachments/assets/677ca092-d034-4722-a716-44d685a5943b" />
+<img width="5000" height="5000" alt="1001494449" src="https://github.com/user-attachments/assets/9416d5b8-6641-4422-b903-2e9c4b5e294a" />
 
 </div>
+
 
 An offline, single-file interactive ECG learning tool for medical students: basics, 3D leads heart, clinical cases, simulator, quiz and quick reference.
 <img width="4000" height="2252" alt="1001493929" src="https://github.com/user-attachments/assets/84ac9032-2ea7-41da-bc0d-ea8c974dbcb0" />
