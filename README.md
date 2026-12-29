@@ -1,8 +1,9 @@
 <p align="center">
-  <img width="5000" height="5000" alt="1001493960" src="https://github.com/user-attachments/assets/c012069f-475f-4518-8e39-d89a86f3f6d5" />
+  <img width="2000" height="2000" alt="1001493993" src="https://github.com/user-attachments/assets/45bc05d9-f793-44a3-88ee-63c30490fa28" />
+
 <p align="center"> # ECG Tool by Medical Tools
 
-An offline, single-file interactive ECG learning tool for medical students: basics, 3D heart, clinical cases, simulator, quiz and quick reference.
+An offline, single-file interactive ECG learning tool for medical students: basics, 3D leads heart, clinical cases, simulator, quiz and quick reference.
 <img width="4000" height="2252" alt="1001493929" src="https://github.com/user-attachments/assets/84ac9032-2ea7-41da-bc0d-ea8c974dbcb0" />
 
 
