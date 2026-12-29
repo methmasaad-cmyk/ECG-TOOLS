@@ -1,5 +1,5 @@
 <p align="center">
-  <img width="2000" height="2000" alt="1001493993" src="https://github.com/user-attachments/assets/45bc05d9-f793-44a3-88ee-63c30490fa28" />
+  <img width="200" height="200" alt="1001493993" src="https://github.com/user-attachments/assets/45bc05d9-f793-44a3-88ee-63c30490fa28" />
 
 <p align="center"> # ECG Tool by Medical Tools
 
