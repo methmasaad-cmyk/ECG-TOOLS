@@ -4,12 +4,6 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
   <meta name="theme-color" content="#080C0A">
   <meta name="description" content="ECG TOOL by Medical Tools — Interactive offline-first ECG Masterclass featuring 3D cardiac territories, 12-step systematic reading, 50 clinical 12-lead ECG cases, real-time simulator, and 55-question exam quiz.">
-  <link rel="manifest" href="manifest.webmanifest">
-  <link rel="apple-touch-icon" href="icons/icon-180.png">
-  <meta name="mobile-web-app-capable" content="yes">
-  <meta name="apple-mobile-web-app-capable" content="yes">
-  <meta name="apple-mobile-web-app-status-bar-style" content="black">
-  <meta name="apple-mobile-web-app-title" content="ECG TOOL">
   <title>ECG TOOL — Interactive ECG Masterclass | By Medical Tools</title>
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23080C0A'/%3E%3Crect x='2' y='2' width='60' height='60' rx='12' fill='none' stroke='%2300FF88' stroke-width='2' stroke-opacity='0.5'/%3E%3Cpath d='M8 34h12l7-18 10 34 7-16h12' fill='none' stroke='%2300FF88' stroke-width='5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
   <style>
@@ -269,6 +263,7 @@ html, body {
 }
 .bnav-btn svg { width: 19px; height: 19px; }
 .bnav-btn.active { color: var(--primary); }
+@media (max-width: 380px) { .bnav-btn { flex: 1; min-width: 0; padding-left: 1px; padding-right: 1px; } }
 
 /* Main Content */
 .main {
@@ -874,7 +869,30 @@ code { font-family: var(--font-mono); font-size: 12.5px; background: rgba(0,255,
 }
 
   </style>
-<style id="vs-css" data-json="{}">@keyframes vs-fade{from{opacity:0}}@keyframes vs-slide{from{translate:0 40px;opacity:0}}@keyframes vs-zoom{from{scale:.7;opacity:0}}@keyframes vs-rotate{to{rotate:360deg}}@keyframes vs-bounce{50%{translate:0 -18px}}@keyframes vs-float{50%{translate:12px -28px}}@keyframes vs-pulse{50%{scale:1.07}}@keyframes vs-glow{50%{filter:drop-shadow(0 0 14px #ffb547)}}@keyframes vs-blurin{from{filter:blur(12px);opacity:0}}@media(prefers-reduced-motion:reduce){[data-vs]{animation:none!important}}@keyframes vs-par{from{translate:0 90px}to{translate:0 -90px}}@keyframes vs-wave{to{translate:-600px 0}}@keyframes vs-cube{from{rotate:1 1 0 0deg}to{rotate:1 1 0 360deg}}@keyframes vs-neon{50%{filter:brightness(1.4) saturate(1.6)}}.vs-cube i{position:absolute;inset:0;border:1px solid currentColor;background:color-mix(in srgb,currentColor 25%,transparent)}.vs-field{display:flex;flex-direction:column;gap:6px;margin:10px 0}.vs-field:has([type=checkbox],[type=radio]){flex-direction:row;align-items:center}.vs-field :is(input,select,textarea):not([type=checkbox],[type=radio]){padding:10px;border:1px solid #9aa3b8;border-radius:10px;font:inherit}@media(prefers-reduced-motion:reduce){[data-vs][data-vs][data-vs]{animation:none!important}}.vs-cube i:nth-child(1){transform: translateZ(70px)}.vs-cube i:nth-child(2){transform:rotateY(180deg) translateZ(70px)}.vs-cube i:nth-child(3){transform:rotateY(90deg) translateZ(70px)}.vs-cube i:nth-child(4){transform:rotateY(-90deg) translateZ(70px)}.vs-cube i:nth-child(5){transform:rotateX(90deg) translateZ(70px)}.vs-cube i:nth-child(6){transform:rotateX(-90deg) translateZ(70px)}@keyframes vs-pan{from{background-position:0 0}to{background-position:100% 100%}}@keyframes vs-stars{to{background-position:0 600px}}@keyframes vs-grid{to{background-position:0 40px}}@keyframes vs-shake{25%{translate:-6px 0}75%{translate:6px 0}}@keyframes vs-halo{50%{box-shadow:0 0 0 6px #7c5cff77}}@keyframes vs-hue{to{filter:hue-rotate(360deg)}}@keyframes vs-hover{50%{translate:0 -6px}}.vs-form{display:flex;flex-direction:column;gap:14px;box-sizing:border-box;width:90%;max-width:420px;margin:32px auto;padding:28px;border-radius:24px}.vs-form h2{margin:0;text-align:center;color:inherit}.vs-form .vs-field{margin:0}.vs-form :is(input,select,textarea):not([type=checkbox]){box-sizing:border-box;width:100%;padding:12px 14px;border:1px solid;border-radius:12px;font:inherit;transition:.3s}.vs-form option{color:#111}.vs-form button{padding:13px;border:0;border-radius:12px;font:inherit;font-weight:700;cursor:pointer;transition:.3s}.vs-form button:hover{translate:0 -3px;filter:brightness(1.12)}.vs-form.vs-crystal{color:#fff;background:linear-gradient(135deg,#ffffff40,#ffffff0d 45%,#ffffff26) #26305caa;-webkit-backdrop-filter:blur(22px) saturate(180%);backdrop-filter:blur(22px) saturate(180%);border:1px solid #ffffff70;box-shadow:0 24px 60px #0005,inset 0 1px 1px #fff9}.vs-form.vs-crystal :is(input,select,textarea){background:#ffffff1f;color:#fff;border-color:#ffffff55}.vs-form.vs-crystal button{background:linear-gradient(135deg,#fff,#cfe0ff);color:#1b2350}.vs-form.vs-neondark{color:#e8fbff;background:#0a0b16;border:1px solid #00e5ff;box-shadow:0 0 18px #00e5ff88,0 0 60px #ff2bd655}.vs-form.vs-neondark :is(input,select,textarea){background:#11132a;color:#e8fbff;border-color:#3a3f8f}.vs-form.vs-neondark button{background:linear-gradient(90deg,#00e5ff,#ff2bd6);color:#05060d;box-shadow:0 0 18px #00e5ff}.vs-form.vs-modern{color:#1c2233;background:#fff;box-shadow:0 20px 50px #0002}.vs-form.vs-modern :is(input,select,textarea){background:#f4f6fb;color:#1c2233;border-color:#dfe3ee}.vs-form.vs-modern button{background:linear-gradient(135deg,#5b6cff,#8f5bff);color:#fff}</style></head>
+<style id="vs-css" data-json="{}">@keyframes vs-fade{from{opacity:0}}@keyframes vs-slide{from{translate:0 40px;opacity:0}}@keyframes vs-zoom{from{scale:.7;opacity:0}}@keyframes vs-rotate{to{rotate:360deg}}@keyframes vs-bounce{50%{translate:0 -18px}}@keyframes vs-float{50%{translate:12px -28px}}@keyframes vs-pulse{50%{scale:1.07}}@keyframes vs-glow{50%{filter:drop-shadow(0 0 14px #ffb547)}}@keyframes vs-blurin{from{filter:blur(12px);opacity:0}}@media(prefers-reduced-motion:reduce){[data-vs]{animation:none!important}}@keyframes vs-par{from{translate:0 90px}to{translate:0 -90px}}@keyframes vs-wave{to{translate:-600px 0}}@keyframes vs-cube{from{rotate:1 1 0 0deg}to{rotate:1 1 0 360deg}}@keyframes vs-neon{50%{filter:brightness(1.4) saturate(1.6)}}.vs-cube i{position:absolute;inset:0;border:1px solid currentColor;background:color-mix(in srgb,currentColor 25%,transparent)}.vs-field{display:flex;flex-direction:column;gap:6px;margin:10px 0}.vs-field:has([type=checkbox],[type=radio]){flex-direction:row;align-items:center}.vs-field :is(input,select,textarea):not([type=checkbox],[type=radio]){padding:10px;border:1px solid #9aa3b8;border-radius:10px;font:inherit}@media(prefers-reduced-motion:reduce){[data-vs][data-vs][data-vs]{animation:none!important}}.vs-cube i:nth-child(1){transform: translateZ(70px)}.vs-cube i:nth-child(2){transform:rotateY(180deg) translateZ(70px)}.vs-cube i:nth-child(3){transform:rotateY(90deg) translateZ(70px)}.vs-cube i:nth-child(4){transform:rotateY(-90deg) translateZ(70px)}.vs-cube i:nth-child(5){transform:rotateX(90deg) translateZ(70px)}.vs-cube i:nth-child(6){transform:rotateX(-90deg) translateZ(70px)}@keyframes vs-pan{from{background-position:0 0}to{background-position:100% 100%}}@keyframes vs-stars{to{background-position:0 600px}}@keyframes vs-grid{to{background-position:0 40px}}@keyframes vs-shake{25%{translate:-6px 0}75%{translate:6px 0}}@keyframes vs-halo{50%{box-shadow:0 0 0 6px #7c5cff77}}@keyframes vs-hue{to{filter:hue-rotate(360deg)}}@keyframes vs-hover{50%{translate:0 -6px}}.vs-form{display:flex;flex-direction:column;gap:14px;box-sizing:border-box;width:90%;max-width:420px;margin:32px auto;padding:28px;border-radius:24px}.vs-form h2{margin:0;text-align:center;color:inherit}.vs-form .vs-field{margin:0}.vs-form :is(input,select,textarea):not([type=checkbox]){box-sizing:border-box;width:100%;padding:12px 14px;border:1px solid;border-radius:12px;font:inherit;transition:.3s}.vs-form option{color:#111}.vs-form button{padding:13px;border:0;border-radius:12px;font:inherit;font-weight:700;cursor:pointer;transition:.3s}.vs-form button:hover{translate:0 -3px;filter:brightness(1.12)}.vs-form.vs-crystal{color:#fff;background:linear-gradient(135deg,#ffffff40,#ffffff0d 45%,#ffffff26) #26305caa;-webkit-backdrop-filter:blur(22px) saturate(180%);backdrop-filter:blur(22px) saturate(180%);border:1px solid #ffffff70;box-shadow:0 24px 60px #0005,inset 0 1px 1px #fff9}.vs-form.vs-crystal :is(input,select,textarea){background:#ffffff1f;color:#fff;border-color:#ffffff55}.vs-form.vs-crystal button{background:linear-gradient(135deg,#fff,#cfe0ff);color:#1b2350}.vs-form.vs-neondark{color:#e8fbff;background:#0a0b16;border:1px solid #00e5ff;box-shadow:0 0 18px #00e5ff88,0 0 60px #ff2bd655}.vs-form.vs-neondark :is(input,select,textarea){background:#11132a;color:#e8fbff;border-color:#3a3f8f}.vs-form.vs-neondark button{background:linear-gradient(90deg,#00e5ff,#ff2bd6);color:#05060d;box-shadow:0 0 18px #00e5ff}.vs-form.vs-modern{color:#1c2233;background:#fff;box-shadow:0 20px 50px #0002}.vs-form.vs-modern :is(input,select,textarea){background:#f4f6fb;color:#1c2233;border-color:#dfe3ee}.vs-form.vs-modern button{background:linear-gradient(135deg,#5b6cff,#8f5bff);color:#fff}</style>  <!-- PWA & iOS Home Screen Support -->
+  <link rel="manifest" href="./manifest.json">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="ECG TOOL">
+  <link rel="apple-touch-icon" sizes="180x180" href="./apple-touch-icon.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="./favicon-32.png">
+  <style id="pwa-ios-safe-area">
+    @media (max-width: 820px) {
+      .mobile-header {
+        padding-top: calc(env(safe-area-inset-top, 0px) + 6px) !important;
+      }
+      .main {
+        padding-top: calc(env(safe-area-inset-top, 0px) + 74px) !important;
+      }
+    }
+    @media (min-width: 821px) {
+      .sidebar {
+        padding-top: calc(env(safe-area-inset-top, 0px) + 20px);
+      }
+    }
+  </style>
+</head>
 <body>
   <!-- Ambient Neon Medical Monitor Background -->
   <div class="ambient-bg" aria-hidden="true">
@@ -998,6 +1016,10 @@ Telegram: @TUCOM_AI</div>
     <button class="bnav-btn" data-nav="fundamentals">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path></svg>
       Basics
+    </button>
+    <button class="bnav-btn" data-nav="systematic">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 11l3 3L22 4"></path><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"></path></svg>
+      12-Step
     </button>
     <button class="bnav-btn" data-nav="cases">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 12h-4l-3 9L9 3l-3 9H2"></path></svg>
@@ -3341,7 +3363,7 @@ Telegram: @TUCOM_AI</div>
       scenario: 'Routine pre-clinical health screening prior to starting hospital rotations. Completely asymptomatic with no cardiac family history and excellent exercise tolerance.',
       metrics: { rate: '74 bpm', rhythm: 'Regular Sinus', axis: 'Normal (+55°)', pWave: 'Upright I, II, aVF; neg aVR', pr: '160 ms', qrs: '84 ms', stT: 'Isoelectric ST; concordant asymmetric T', qt: 'QTc ~405 ms' },
       question: 'Which feature confirms this tracing originates from the Sinoatrial (SA) Node?',
-      options: ['Heart rate between 40 and 60 bpm', 'Upright P waves in Lead II (inverted in aVR) with 1:1 conduction before every narrow QRS', 'Deep Q waves in V1–V3', 'PR interval >240 ms'],
+      options: ['Heart rate between 40 and 60 bpm with P waves buried inside or following every narrow QRS complex', 'Upright P waves in Lead II (inverted in aVR) with 1:1 conduction before every narrow QRS', 'Deep Q waves in V1–V3', 'PR interval >240 ms'],
       answer: 1,
       diagnosis: 'Normal Sinus Rhythm (74 bpm)',
       explanation: 'Every QRS is preceded by a uniform upright P wave in I, II, and aVF and an inverted P wave in aVR, marching regularly at 74 bpm (~4 large squares R–R). PR is 160 ms (4 small boxes), QRS is narrow at 84 ms (~2 small boxes), R-wave progression grows smoothly from V1 to V5, ST segments sit flat on the TP baseline, and T waves are smooth and asymmetric.',
@@ -3361,7 +3383,7 @@ Telegram: @TUCOM_AI</div>
       scenario: 'Compare two sinus rate extremes using the toggle tabs above the 12-lead ECG: one resting athlete with BP 114/72, and one febrile tachycardic patient with BP 96/62.',
       metrics: { rate: '44 bpm (Brady) / 128 bpm (Tachy)', rhythm: 'Regular Sinus', axis: 'Normal', pWave: 'Normal sinus P before every QRS', pr: '150–180 ms', qrs: '84–88 ms', stT: 'Normal; T may encroach on P at high HR', qt: 'QTc normal' },
       question: 'When does Sinus Bradycardia or Sinus Tachycardia become clinically dangerous and require urgent treatment?',
-      options: ['Whenever HR drops below 59 bpm in a healthy athlete', 'When accompanied by hemodynamic instability or end-organ hypoperfusion (hypotension, syncope, shock, ischemic chest pain, acute heart failure)', 'Only when the QRS exceeds 90 ms', 'Whenever the patient is sleeping'],
+      options: ['Whenever HR drops below 59 bpm in a healthy athlete', 'When accompanied by hemodynamic instability or end-organ hypoperfusion (hypotension, syncope, shock, ischemic chest pain, acute heart failure)', 'Only when the QRS exceeds 90 ms, since any mild widening shows that the sinus rhythm is about to fail', 'Whenever the patient is sleeping'],
       answer: 1,
       diagnosis: 'Sinus Bradycardia (<60 bpm) & Sinus Tachycardia (>100 bpm)',
       explanation: 'Both tracings maintain strict sinus origin (upright P in II, inverted in aVR, 1:1 conduction). In Bradycardia, R–R spans ~6.8 large squares (300 ÷ 6.8 ≈ 44 bpm). In Tachycardia, R–R shrinks to ~2.3 large squares (~128 bpm). Notice the P-wave morphology stays normal and gradually accelerates — unlike SVT, which starts/stops abruptly.',
@@ -3377,7 +3399,7 @@ Telegram: @TUCOM_AI</div>
       scenario: 'History of hypertension and poorly controlled diabetes. Presents with fluttering chest discomfort and fatigue. No chest pain or syncope.',
       metrics: { rate: 'Ventricular ~118 bpm (RVR)', rhythm: 'Irregularly Irregular', axis: 'Normal', pWave: 'ABSENT — chaotic fibrillatory (f) waves', pr: 'Not measurable', qrs: 'Narrow (84 ms)', stT: 'No acute STE', qt: 'Variable with R–R' },
       question: 'Which two ECG hallmarks definitively diagnose Atrial Fibrillation?',
-      options: ['Regular sawtooth waves with 2:1 conduction', 'Irregularly irregular R–R intervals + absent discrete P waves (fibrillatory baseline)', 'Wide QRS >160 ms with AV dissociation', 'Constant PR >240 ms with dropped QRS'],
+      options: ['Regular sawtooth flutter waves at about 300 per minute with a fixed 2:1 ventricular conduction ratio', 'Irregularly irregular R–R intervals + absent discrete P waves (fibrillatory baseline)', 'Wide QRS >160 ms with AV dissociation', 'Constant PR interval over 240 ms with periodically dropped QRS complexes and regular P-P intervals'],
       answer: 1,
       diagnosis: 'Atrial Fibrillation with Rapid Ventricular Response (RVR)',
       explanation: 'March out the R–R intervals on the Lead II rhythm strip — every interval varies unpredictably with zero repeating pattern (irregularly irregular). Discrete P waves are completely replaced by low-amplitude, undulating chaotic fibrillatory (f) waves at 350–600/min. QRS remains narrow because ventricular activation still uses the normal His–Purkinje system.',
@@ -3393,7 +3415,7 @@ Telegram: @TUCOM_AI</div>
       scenario: 'Reports sudden onset of rapid steady heart racing while climbing stairs. Auscultation reveals a remarkably regular rapid heart rate right at 150 beats per minute.',
       metrics: { rate: 'Atrial 300 bpm • Ventricular 150 bpm (2:1)', rhythm: 'Regular (often fixed 2:1, 3:1, or 4:1)', axis: 'Normal', pWave: 'Sawtooth Flutter (F) waves (II, III, aVF)', pr: 'Fixed/variable F-R', qrs: 'Narrow (86 ms)', stT: 'Baseline distorted by F waves', qt: 'Normal' },
       question: 'A regular narrow-complex tachycardia at EXACTLY 150 bpm should immediately make you suspect:',
-      options: ['Sinus Bradycardia', 'Atrial Flutter with 2:1 AV conduction', 'Complete Heart Block', 'Ventricular Fibrillation'],
+      options: ['Sinus Bradycardia with a marked first-degree AV delay', 'Atrial Flutter with 2:1 AV conduction', 'Complete Heart Block with a junctional escape rhythm', 'Coarse Ventricular Fibrillation with visible oscillations'],
       answer: 1,
       diagnosis: 'Typical Atrial Flutter with 2:1 AV Block (150 bpm)',
       explanation: 'Look closely at the inferior leads (II, III, aVF): classic negative "sawtooth" flutter (F) waves cycle relentlessly at 300/min (1 large box apart!) with zero flat isoelectric baseline between them. In V1, the flutter waves appear upright and discrete. With 2:1 AV nodal conduction, ventricular rate lands squarely at 150 bpm.',
@@ -3409,7 +3431,7 @@ Telegram: @TUCOM_AI</div>
       scenario: 'Started abruptly while bending over to tie her shoes. No prior heart disease. Denies chest pain, syncope, or dyspnea. Reports two shorter self-resolving episodes previously.',
       metrics: { rate: '185 bpm (typically 150–250 bpm)', rhythm: 'Strictly Regular', axis: 'Normal', pWave: 'Hidden / buried in QRS (retrograde)', pr: 'Not visible', qrs: 'Narrow (80 ms)', stT: 'Rate-related mild STD possible', qt: 'Shortened due to fast HR' },
       question: 'Which primary mechanism accounts for ~60% of paroxysmal regular narrow-complex SVTs in young adults?',
-      options: ['Chaotic pulmonary vein micro-reentry', 'AV Nodal Re-entrant Tachycardia (AVNRT) using dual slow/fast pathways inside the AV node', 'Complete degeneration of ventricular myocardium', 'Digoxin-induced automaticity'],
+      options: ['Chaotic micro-reentry arising around the pulmonary veins, bombarding the AV node with irregular impulses', 'AV Nodal Re-entrant Tachycardia (AVNRT) using dual slow/fast pathways inside the AV node', 'Complete degeneration of ventricular myocardium', 'Digoxin-induced automaticity'],
       answer: 1,
       diagnosis: 'Supraventricular Tachycardia (likely AVNRT)',
       explanation: 'Regular, laser-sharp narrow-complex tachycardia at 185 bpm with NO visible upright P waves before QRS (hidden inside or immediately trailing as pseudo-r′ in V1 / pseudo-s in II, III, aVF). Unlike Sinus Tachycardia, SVT starts and stops instantaneously ("light switch") and commonly exceeds 150–170 bpm at rest.',
@@ -3425,7 +3447,7 @@ Telegram: @TUCOM_AI</div>
       scenario: 'Brought by EMS with abrupt onset dizziness and chest pressure. History of coronary artery bypass grafting 4 years ago. Telemetry reveals a rapid wide-complex rhythm.',
       metrics: { rate: '172 bpm', rhythm: 'Regular Wide Complex', axis: 'Extreme / Northwest', pWave: 'AV Dissociation (independent P waves)', pr: 'Dissociated', qrs: 'Very Wide (~168 ms)', stT: 'Discordant T waves', qt: 'Prolonged' },
       question: 'Look closely at beats 10 and 15 on the Lead II rhythm strip — they are narrower/hybrid. What are these pathognomonic signs of VT?',
-      options: ['Delta waves and Osborn waves', 'Capture beat (narrow normal sinus complex) and Fusion beat (hybrid complex)', 'Mobitz I Wenckebach drops', 'Electrical alternans'],
+      options: ['Delta waves on the first beat of each run together with Osborn waves at every J-point of the strip', 'Capture beat (narrow normal sinus complex) and Fusion beat (hybrid complex)', 'Mobitz I Wenckebach cycles with progressive PR lengthening before each dropped QRS complex', 'Electrical alternans'],
       answer: 1,
       diagnosis: 'Monomorphic Ventricular Tachycardia (VT) — Unstable',
       explanation: 'Rapid regular WIDE-complex tachycardia (QRS ~168 ms) with a dominant R in aVR (Vereckei positive), extreme axis, AV dissociation, and a classic CAPTURE beat (a normal sinus impulse sneaks through the AV node to capture the ventricles cleanly) plus a FUSION beat (hybrid collision of sinus & ventricular depolarization). Both are 100% diagnostic of VT!',
@@ -3441,7 +3463,7 @@ Telegram: @TUCOM_AI</div>
       scenario: 'Code blue activated immediately. Defibrillator pads are applied to the bare chest while chest compressions begin.',
       metrics: { rate: 'Unmeasurable (300–500 chaotic waves/min)', rhythm: 'Completely Chaotic / Disorganized', axis: 'None', pWave: 'Absent', pr: 'Absent', qrs: 'Absent — NO identifiable complexes', stT: 'Absent', qt: 'Absent' },
       question: 'Why does Ventricular Fibrillation produce ZERO effective cardiac output?',
-      options: ['Because the heart rate is too slow (<30 bpm)', 'Because uncoordinated, chaotic electrical activity causes the ventricles to quiver randomly without synchronized contraction', 'Because the PR interval is >300 ms', 'Because the AV node completely blocks every sinus beat'],
+      options: ['Because the heart rate is too slow (<30 bpm)', 'Because uncoordinated, chaotic electrical activity causes the ventricles to quiver randomly without synchronized contraction', 'Because the PR interval is >300 ms', 'Because the AV node completely blocks every sinus impulse, leaving the ventricles without any electrical activity whatsoever'],
       answer: 1,
       diagnosis: 'Ventricular Fibrillation (Cardiac Arrest)',
       explanation: 'There are NO P waves, NO QRS complexes, and NO T waves — only continuous, irregular, wildly fluctuating waveforms of varying amplitude and frequency. Note: ALWAYS verify lead attachment (detached electrodes mimic fine VF, and chest tremor mimics coarse VF!) by checking the patient’s pulse immediately.',
@@ -3463,7 +3485,7 @@ Telegram: @TUCOM_AI</div>
       scenario: 'Switch between the 4 sub-views above to master Anterior, Inferior, Lateral STEMI (with reciprocal depressions!) versus NSTEMI (subendocardial ST depression & T inversion).',
       metrics: { rate: '68–102 bpm', rhythm: 'Sinus Rhythm', axis: 'Normal', pWave: 'Normal', pr: '160 ms', qrs: 'Pathological Q waves may develop', stT: 'Convex STE ≥1–2 mm + Reciprocal STD (STEMI) vs Horizontal STD (NSTEMI)', qt: 'Normal to mildly prolonged' },
       question: 'Which statement about diagnosing NSTEMI versus STEMI on ECG is MOST accurate?',
-      options: ['A completely normal ECG definitively rules out NSTEMI', 'STEMI shows ST elevation meeting AHA/ESC cutoffs (≥1 mm; V2–V3 sex/age adjusted), whereas NSTEMI CANNOT be diagnosed or excluded by ECG alone — troponin elevation & clinical picture are mandatory', 'NSTEMI requires convex ST elevation in V1–V4', 'Reciprocal ST depression only occurs in pericarditis'],
+      options: ['A completely normal ECG definitively rules out NSTEMI, so a symptomatic patient with a flat tracing can be discharged without troponin testing', 'STEMI shows ST elevation meeting AHA/ESC cutoffs (≥1 mm; V2–V3 sex/age adjusted), whereas NSTEMI CANNOT be diagnosed or excluded by ECG alone — troponin elevation & clinical picture are mandatory', 'NSTEMI requires convex ST elevation in V1–V4', 'Reciprocal ST depression only occurs in pericarditis'],
       answer: 1,
       diagnosis: 'Acute Myocardial Infarction (STEMI Subtypes & NSTEMI)',
       explanation: 'Anterior STEMI: convex "tombstone" STE in V1–V4 with reciprocal STD in III/aVF (LAD occlusion). Inferior STEMI: STE in II, III, aVF (III > II favors RCA!) with reciprocal STD in I & aVL. Lateral STEMI: STE in I, aVL, V5–V6 with reciprocal STD in III & aVF (LCx/D1). NSTEMI: horizontal/downsloping ST depression & T-wave inversion reflecting subendocardial ischemia — note that ~25% of "NSTEMIs" actually harbor an acute occluded artery (OMI), and an initially normal ECG NEVER rules out NSTEMI!',
@@ -3485,7 +3507,7 @@ Telegram: @TUCOM_AI</div>
       scenario: 'Toggle across all 4 classic grades of AV conduction block above. Watch the PR interval and P-to-QRS relationship closely on the continuous Lead II rhythm strip!',
       metrics: { rate: 'Atrial 70–90 bpm; Ventricular 38–68 bpm', rhythm: 'Regular (1st°, 3rd°) vs Regularly Irregular (Mobitz I/II)', axis: 'Normal', pWave: 'March out regularly in ALL 4 blocks', pr: 'Fixed >200 ms / Progressive / Constant+drop / Dissociated', qrs: 'Narrow (nodal) or Wide (infra-Hisian escape)', stT: 'Variable', qt: 'Normal' },
       question: 'Which AV block is benign (usually AV nodal) vs DANGEROUS (infra-Hisian, high risk of sudden asystole requiring permanent pacemaker)?',
-      options: ['Mobitz II is benign; Mobitz I requires an urgent pacemaker', '1st-degree & Mobitz I are usually nodal and benign; Mobitz II & 3rd-degree Complete Heart Block are dangerous and require pacing evaluation', '3rd-degree block is harmless if P waves are visible', 'First-degree block always requires atropine'],
+      options: ['Mobitz II is benign and needs only reassurance, whereas Mobitz I is infranodal and requires an urgent permanent pacemaker', '1st-degree & Mobitz I are usually nodal and benign; Mobitz II & 3rd-degree Complete Heart Block are dangerous and require pacing evaluation', '3rd-degree block is harmless if P waves are visible', 'First-degree block always requires atropine'],
       answer: 1,
       diagnosis: 'Atrioventricular (AV) Conduction Blocks (1st° → 3rd°)',
       explanation: '• 1st° AV Block: Every P conducts, fixed PR >200 ms (here 280 ms). No dropped beats!\n• 2nd° Mobitz I (Wenckebach): Progressive PR prolongation (170 → 280 → 330 ms) until a P wave fails to conduct → reset ("longer, longer, longer, drop!").\n• 2nd° Mobitz II (Hay): Constant PR (170 ms) followed by sudden unexpected dropped QRS ("if some P’s don’t get through with constant PR, that’s Mobitz II").\n• 3rd° Complete Heart Block: TOTAL AV dissociation — P waves march regularly at ~82 bpm completely independently of the slow ventricular escape (~38 bpm)!',
@@ -3505,7 +3527,7 @@ Telegram: @TUCOM_AI</div>
       scenario: 'Toggle between Right and Left Bundle Branch Block above. Inspect Leads V1–V2 and Leads I, aVL, V5–V6 closely — use the classic "MaRRoW / WiLLiaM" mnemonic!',
       metrics: { rate: '74–76 bpm', rhythm: 'Regular Sinus', axis: 'Normal (RBBB) / Normal or LAD (LBBB)', pWave: 'Normal', pr: '160 ms', qrs: 'Wide ≥120 ms (140–160 ms)', stT: 'Appropriate DISCORDANCE (opposite main QRS!)', qt: 'Mildly lengthened by wide QRS' },
       question: 'Which QRS pattern in Leads V1 and V6 classicly confirms Left Bundle Branch Block (LBBB)?',
-      options: ['rSR′ ("M") in V1 and wide slurred S in V6', 'Deep broad QS/rS ("W") in V1–V3 and broad notched monophasic R ("M") in I, aVL, V5–V6 with NO septal Q waves', 'Narrow QRS <100 ms with delta waves', 'Short PR interval with peaked T waves'],
+      options: ['rSR′ (M) pattern in V1 with a wide slurred S wave in I and V6, preserved septal q waves in the lateral leads, and a QRS of 120 ms or more', 'Deep broad QS/rS ("W") in V1–V3 and broad notched monophasic R ("M") in I, aVL, V5–V6 with NO septal Q waves', 'Narrow QRS <100 ms with delta waves', 'Short PR interval with peaked T waves'],
       answer: 1,
       diagnosis: 'Right Bundle Branch Block (RBBB) & Left Bundle Branch Block (LBBB)',
       explanation: '• RBBB ("MaRRoW"): QRS ≥120 ms, rSR′ ("M-shaped" rabbit ears) in V1–V2, wide slurred S wave in I, aVL, V5–V6, and secondary T-wave inversion in V1–V2.\n• LBBB ("WiLLiaM"): QRS ≥120 ms, deep broad rS/QS ("W-shaped") in V1–V3, broad notched/monophasic R ("M-shaped") in I, aVL, V5–V6, ABSENT septal q waves in V5–V6/I, and APPROPRIATE DISCORDANT ST–T changes (ST/T points opposite the main QRS deflection!).',
@@ -3521,7 +3543,7 @@ Telegram: @TUCOM_AI</div>
       scenario: 'Smoker with hyperlipidemia presents clutching his chest (Levine sign) shortly after waking.',
       metrics: { rate: '98 bpm', rhythm: 'Regular Sinus', axis: 'Normal', pWave: 'Normal', pr: '158 ms', qrs: 'Poor R wave progression + early Q in V1–V3', stT: '3–5 mm convex STE V1–V4; reciprocal STD III, aVF', qt: 'Normal' },
       question: 'Which coronary artery is most likely occluded in this tracing?',
-      options: ['Right Coronary Artery (RCA)', 'Left Anterior Descending (LAD)', 'Obtuse Marginal branch only', 'Posterior Descending Artery'],
+      options: ['Right Coronary Artery (RCA), proximal segment', 'Left Anterior Descending (LAD)', 'Obtuse Marginal branch only', 'Posterior Descending Artery, a branch of the RCA'],
       answer: 1,
       diagnosis: 'Acute Anterior STEMI (Proximal LAD Occlusion)',
       explanation: 'Dramatic convex ST-segment elevation in V1–V4 (peaking at 5 mm in V2–V3 — far above the ≥2 mm cutoff for men ≥40y!) with broad hyperacute T waves and reciprocal ST depression in III & aVF.',
@@ -3537,7 +3559,7 @@ Telegram: @TUCOM_AI</div>
       scenario: 'Initially thought to be gastritis; EMS obtained a 12-lead ECG revealing inferior ST elevation plus marked anterior precordial ST depression.',
       metrics: { rate: '64 bpm', rhythm: 'Regular Sinus', axis: 'Normal', pWave: 'Normal', pr: '166 ms', qrs: 'Tall broad R waves in V1–V3', stT: 'STE II, III, aVF + horizontal STD V1–V3 + STD aVL', qt: 'Normal' },
       question: 'What do the prominent R waves and horizontal ST depression in V1–V3 represent alongside Inferior STE?',
-      options: ['Benign repolarization variant', 'Mirror-image Posterior (Inferobasal) MI Extension — confirm with posterior leads V7–V9!', 'Isolated Left Atrial Enlargement', 'Hypokalemia'],
+      options: ['Benign repolarization variant', 'Isolated Left Atrial Enlargement with a prominent terminal P force in V1–V3', 'Isolated Left Atrial Enlargement', 'Hypokalemia'],
       answer: 1,
       diagnosis: 'Acute Inferoposterior STEMI',
       explanation: 'STE in II, III, aVF with reciprocal STD in I & aVL confirms Inferior STEMI. Simultaneously, deep horizontal STD + tall R waves + upright T waves in V1–V3 reflect the mirror image of ST elevation over the posterior LV wall!',
@@ -3569,7 +3591,7 @@ Telegram: @TUCOM_AI</div>
       scenario: 'Had crushing chest pain 2 hours ago while shoveling; completely comfortable in the ED now. Demands to go home.',
       metrics: { rate: '72 bpm', rhythm: 'Regular Sinus', axis: 'Normal', pWave: 'Normal', pr: '160 ms', qrs: 'Preserved R waves; NO pathological Q waves', stT: 'Biphasic (+ then −) T waves in V2–V3', qt: 'Normal to borderline long' },
       question: 'What critical vascular lesion does Wellens Syndrome predict, and what test is STRICTLY CONTRAINDICATED?',
-      options: ['Mild RCA spasm; give nitrates', 'Critical proximal LAD stenosis; DO NOT perform an Exercise Stress Test (can precipitate massive anterior MI/VF!)', 'Viral pericarditis; discharge on ibuprofen', 'Pulmonary embolism; order spirometry'],
+      options: ['Mild RCA vasospasm; give sublingual nitrates and arrange a routine outpatient exercise stress test within six weeks', 'Critical proximal LAD stenosis; DO NOT perform an Exercise Stress Test (can precipitate massive anterior MI/VF)', 'Viral pericarditis; discharge on ibuprofen', 'Pulmonary embolism; order spirometry'],
       answer: 1,
       diagnosis: 'Wellens Syndrome — Type A (Warning Sign of Impending Anterior MI)',
       explanation: 'Biphasic T waves (initially positive, then dipping sharply negative) in V2–V3 (sometimes V4) with preserved precordial R waves, absent pathological Q waves, and minimal/isoelectric ST elevation — specifically occurring in a PAIN-FREE state!',
@@ -3585,7 +3607,7 @@ Telegram: @TUCOM_AI</div>
       scenario: 'Resting comfortably in bed reading her phone. Routine repeat ECG obtained by nurse.',
       metrics: { rate: '70 bpm', rhythm: 'Regular Sinus', axis: 'Normal', pWave: 'Normal', pr: '162 ms', qrs: 'Preserved R waves; NO Q waves', stT: 'Deep, symmetrical T-wave inversions in V2–V4', qt: 'Mildly prolonged (~470 ms)' },
       question: 'Which statement distinguishes Wellens Type B (~75% of cases) from Type A?',
-      options: ['Type B has deep, symmetrical T-wave inversions in V2–V3/V4 (rather than biphasic)', 'Type B involves Leads II, III, aVF exclusively', 'Type B occurs with wide QRS >160 ms', 'Type B is benign and needs no follow-up'],
+      options: ['Type B has deep, symmetrical T-wave inversions in V2–V3/V4 (rather than biphasic)', 'Type B is confined to the inferior Leads II, III and aVF, with no change at all in any precordial lead', 'Type B occurs only with a wide QRS over 160 ms and a bundle branch block pattern from leads V1 to V6', 'Type B is benign and needs no follow-up'],
       answer: 0,
       diagnosis: 'Wellens Syndrome — Type B (Critical Proximal LAD Stenosis)',
       explanation: 'Dramatic, deeply inverted, razor-symmetric T waves in V2, V3, and V4 without pathological Q waves or significant ST elevation (>1 mm).',
@@ -3601,7 +3623,7 @@ Telegram: @TUCOM_AI</div>
       scenario: 'Presents with classic ongoing acute MI symptoms, yet the computer reads "ST depression — non-STEMI".',
       metrics: { rate: '94 bpm', rhythm: 'Regular Sinus', axis: 'Normal', pWave: 'Normal', pr: '158 ms', qrs: 'Narrow', stT: '1–3 mm upsloping STD at J-point rising into tall, prominent, symmetric T waves in V2–V5 + subtle STE in aVR', qt: 'Normal' },
       question: 'De Winter T waves are seen in ~2% of acute occlusions of which vessel?',
-      options: ['Proximal LAD (must treat as STEMI equivalent!)', 'Distal Right Coronary Artery', 'Small obtuse marginal branch', 'Aortic arch dissection'],
+      options: ['Proximal LAD (must treat as STEMI equivalent)', 'Distal Right Coronary Artery (routine outpatient follow-up)', 'Small obtuse marginal branch (conservative medical therapy)', 'Aortic arch dissection (urgent CT angiography of the chest)'],
       answer: 0,
       diagnosis: 'De Winter T Waves — Acute Proximal LAD Occlusion (STEMI Equivalent)',
       explanation: 'Look at V2–V4: depressed J-point with a sharp UPSLOPING ST segment launching straight into towering, wide, symmetric T waves — PLUS slight ST elevation (~0.5–1.5 mm) in aVR! NO classic convex ST elevation is present.',
@@ -3617,7 +3639,7 @@ Telegram: @TUCOM_AI</div>
       scenario: 'Presents acutely diaphoretic and hypoxic with diffuse crackles across both lung fields.',
       metrics: { rate: '112 bpm', rhythm: 'Sinus Tachycardia', axis: 'Normal', pWave: 'Normal', pr: '160 ms', qrs: 'Narrow', stT: 'ST elevation in aVR ≥1 mm (aVR > V1) + widespread diffuse ST depression (I, II, V3–V6)', qt: 'Normal' },
       question: 'In a shocked chest-pain patient, widespread ST depression in ≥6 leads PLUS ST elevation in aVR (>V1) strongly signals:',
-      options: ['Benign sinus tachycardia', 'Left Main Coronary Artery (LMCA) occlusion or severe Triple-Vessel Disease (3VD)', 'Acute viral pericarditis', 'Hypercalcemia'],
+      options: ['Benign sinus tachycardia', 'Left Main Coronary Artery (LMCA) occlusion or severe Triple-Vessel Disease (3VD)', 'Acute viral pericarditis with diffuse inflammation of the whole epicardium', 'Hypercalcemia'],
       answer: 1,
       diagnosis: 'LMCA / Severe Multivessel Subendocardial Ischemia (STE in aVR)',
       explanation: 'Lead aVR looks directly into the left ventricular cavity from the right shoulder — so diffuse global subendocardial ischemia generates a strong ST vector pointing straight TOWARD aVR (elevating aVR & V1) while depressing nearly every other lead (I, II, aVL, aVF, V3–V6).',
@@ -3633,7 +3655,7 @@ Telegram: @TUCOM_AI</div>
       scenario: 'Reports central stabbing chest pain for 24 hours. Audible scratchy pericardial friction rub on auscultation at the left sternal border.',
       metrics: { rate: '96 bpm', rhythm: 'Regular Sinus', axis: 'Normal', pWave: 'Normal', pr: 'DIFFUSE PR segment depression (PR elevation in aVR!)', qrs: 'Narrow; no Q waves', stT: 'Diffuse concave "saddle-shaped" STE (all leads except aVR & V1)', qt: 'Normal' },
       question: 'Which pair of findings MOST strongly favors Acute Pericarditis over STEMI?',
-      options: ['Convex STE in II/III/aVF with reciprocal depression in aVL', 'Diffuse CONCAVE ST elevation across non-anatomical territories + widespread PR depression (PR elevation & STD in aVR)', 'Pathological Q waves in V1–V4', 'Terminal R wave >3 mm in aVR'],
+      options: ['Convex ST elevation limited to II, III and aVF with reciprocal ST depression in aVL, evolving into pathological Q waves and T inversion within hours', 'Diffuse CONCAVE ST elevation across non-anatomical territories + widespread PR depression (PR elevation & STD in aVR)', 'Pathological Q waves in V1–V4', 'Terminal R wave >3 mm in aVR'],
       answer: 1,
       diagnosis: 'Acute Pericarditis (Stage 1)',
       explanation: 'Unlike STEMI (localized coronary territory, convex tombstone STE, reciprocal STD), Pericarditis hits the entire epicardium indiscriminately: widespread CONCAVE ("smiley-face") ST elevation across I, II, III, aVL, aVF, V2–V6, classic PR-segment depression (inverse PR elevation in aVR!), and a subtle downsloping TP segment ("Spodick sign").',
@@ -3649,7 +3671,7 @@ Telegram: @TUCOM_AI</div>
       scenario: 'Automated ECG machine flashed "*** ACUTE MI ***" triggering an anxious cardiology referral.',
       metrics: { rate: '58 bpm', rhythm: 'Sinus Bradycardia', axis: 'Normal', pWave: 'Normal', pr: '160 ms (NO PR depression)', qrs: 'Narrow; notched J-point ("fish-hook" in V4!)', stT: 'Concave mild STE (1–2 mm) V2–V5 + tall concordant T waves', qt: 'Normal' },
       question: 'Which ECG clue in Lead V4 is classic for Benign Early Repolarization?',
-      options: ['Pathological Q waves ≥40 ms', 'Notched/slurred J-point ("fish-hook" appearance) with concave STE & ST/T ratio < 0.25', 'Convex tombstone STE with reciprocal III depression', 'Coved STE with inverted T in V1–V2'],
+      options: ['Pathological Q waves of at least 40 ms in the leads with ST elevation, accompanied by loss of R-wave height and terminal T-wave inversion', 'Notched/slurred J-point ("fish-hook" appearance) with concave STE & ST/T ratio < 0.25', 'Convex tombstone ST elevation with an ST/T ratio above 0.25 and clear reciprocal ST depression in the opposite group of leads', 'Coved STE with inverted T in V1–V2'],
       answer: 1,
       diagnosis: 'Benign Early Repolarization (Normal Variant)',
       explanation: 'Look at the end of the QRS in V3–V5: a crisp little notch at the J-point ("fish-hook" sign) lifting smoothly into a concave, upward-smiling ST segment and tall, prominent concordant T wave — with NO PR depression, NO reciprocal ST depression, and ST height / T-wave height < 0.25 in V6.',
@@ -3665,7 +3687,7 @@ Telegram: @TUCOM_AI</div>
       scenario: 'Standard 12-lead shows NO ST elevation above 1 mm anywhere, yet the patient has unmistakable acute MI pain.',
       metrics: { rate: '86 bpm', rhythm: 'Regular Sinus', axis: 'Normal', pWave: 'Normal', pr: '158 ms', qrs: 'Dominant tall broad R wave in V1–V3 (R/S > 1)', stT: 'Deep horizontal STD in V1–V3 + upright T waves', qt: 'Normal' },
       question: 'What bedside ECG maneuver confirms an isolated Posterior STEMI?',
-      options: ['Repeat the same 12-lead at 50 mm/s', 'Place posterior leads V7, V8, V9 on the patient’s left back (look for STE ≥0.5 mm!)', 'Switch RA and LA leads', 'Order an immediate chest X-ray instead'],
+      options: ['Repeat the same 12-lead at 50 mm/s paper speed so that subtle anterior ST changes are easier to measure', 'Place posterior leads V7, V8, V9 on the patient’s left back (look for STE ≥0.5 mm)', 'Swap the RA and LA limb leads and repeat the tracing to look for reciprocal changes in leads I and aVL', 'Order an immediate chest X-ray and wait for the radiology report before recording any additional leads'],
       answer: 1,
       diagnosis: 'Isolated Acute Posterior (Inferobasal) STEMI',
       explanation: 'Flip the image of V1–V3 upside-down in your mind: deep horizontal ST depression becomes convex ST ELEVATION; tall broad R waves become pathological Q waves; upright T waves become inverted T waves! That is an acute posterior STEMI hiding in mirror view.',
@@ -3681,7 +3703,7 @@ Telegram: @TUCOM_AI</div>
       scenario: 'Classic triad: hypotension + elevated jugular venous pressure + clear lung fields (no pulmonary edema!).',
       metrics: { rate: '56 bpm', rhythm: 'Sinus Bradycardia', axis: 'Normal', pWave: 'Normal', pr: '168 ms', qrs: 'Narrow', stT: 'STE III > II + STE in V1 + reciprocal STD I, aVL, V2', qt: 'Normal' },
       question: 'Which medication MUST BE STRICTLY AVOIDED in this hypotensive RV Infarction patient?',
-      options: ['Aspirin', 'Nitrates (nitroglycerin) and aggressive diuretics — RV is acutely preload-dependent!', 'IV Normal Saline bolus', 'Heparin'],
+      options: ['Aspirin', 'Nitrates (nitroglycerin) and aggressive diuretics — RV is acutely preload-dependent', 'Careful IV Normal Saline boluses to restore right ventricular filling pressure and support blood pressure', 'Heparin'],
       answer: 1,
       diagnosis: 'Acute Inferior + Right Ventricular (RV) STEMI',
       explanation: 'Notice two screaming clues pointing to RV infarction: (1) ST elevation in III is noticeably TALLER than II (III > II!), and (2) ST elevation in V1 alongside ST depression in V2! Confirm immediately by placing lead V4 on the RIGHT chest (V4R: STE ≥0.5 mm, or ≥1 mm if man <30y).',
@@ -3697,7 +3719,7 @@ Telegram: @TUCOM_AI</div>
       scenario: 'Arrives fatigued with mild muscle heaviness and paresthesias.',
       metrics: { rate: '66 bpm', rhythm: 'Regular Sinus', axis: 'Normal', pWave: 'Flattened / small amplitude', pr: 'Prolonged (~230 ms)', qrs: 'Mildly widened (~116 ms)', stT: 'Tall, narrow, symmetric, tented ("pinched") T waves', qt: 'Shortened/normal' },
       question: 'What is the FIRST immediate life-saving medication to administer when Hyperkalemia causes ECG changes?',
-      options: ['IV Furosemide', 'IV Calcium (Calcium Gluconate or Chloride) to stabilize the cardiac membrane!', 'Oral Kayexalate alone', 'IV Beta-blocker'],
+      options: ['IV Furosemide bolus to drive brisk urinary potassium loss and lower the serum level within minutes', 'IV Calcium (Calcium Gluconate or Chloride) to stabilize the cardiac membrane', 'Oral Kayexalate alone, repeated every few hours until the ECG changes have completely resolved', 'IV Beta-blocker'],
       answer: 1,
       diagnosis: 'Severe Hyperkalemia (Peaked T Waves)',
       explanation: 'Classic progression as serum K⁺ climbs: (1) >5.5: tall narrow symmetric tented T waves; (2) >6.5: PR prolongation + P-wave flattening/loss; (3) >7.0: QRS widening → bizarre morphology; (4) >8.5: Sine-wave pattern → VF / Asystole!',
@@ -3713,7 +3735,7 @@ Telegram: @TUCOM_AI</div>
       scenario: 'Monitor abruptly transforms into broad undulating sinusoidal waves right after arrival.',
       metrics: { rate: '56 bpm', rhythm: 'Pre-terminal Sine Wave', axis: 'Indeterminate', pWave: 'Completely ABSENT', pr: 'Absent', qrs: 'Extremely wide, merged seamlessly into T wave', stT: 'Merged into sinusoidal oscillation', qt: 'Unmeasurable' },
       question: 'Which intervention immediately reverses this lethal sine-wave pattern?',
-      options: ['Synchronized cardioversion alone', 'Immediate IV Calcium push (repeats may be needed!) + emergent potassium shifting/dialysis', 'IV Amiodarone', 'IV Potassium Chloride'],
+      options: ['Synchronized cardioversion alone, repeated at escalating energy until narrow complexes return to the monitor', 'Immediate IV Calcium push (repeats may be needed) + emergent potassium shifting/dialysis', 'IV Amiodarone 300 mg bolus followed by a continuous infusion to suppress the wide ventricular rhythm', 'IV Potassium Chloride infusion with continuous monitoring to stabilize the ventricular membrane potential'],
       answer: 1,
       diagnosis: 'Critical Hyperkalemia — Pre-Terminal Sine-Wave Pattern',
       explanation: 'P waves have completely vanished and the hugely widened QRS merges directly into the T wave, forming a smooth undulating sine wave — literally seconds to minutes away from VF or asystole!',
@@ -3729,7 +3751,7 @@ Telegram: @TUCOM_AI</div>
       scenario: 'Admitted with gastroenteritis and generalized proximal muscle weakness.',
       metrics: { rate: '72 bpm', rhythm: 'Regular Sinus', axis: 'Normal', pWave: 'Normal (may appear tall)', pr: 'Normal/mildly prolonged', qrs: 'Normal', stT: 'ST depression + flattened T waves + prominent upright U waves (V2–V4)', qt: 'Apparent "pseudo-long QT" (QU interval!)' },
       question: 'Remember the classic visual mnemonic for K⁺ imbalances: "Hyper = Tented T; Hypo = ___"',
-      options: ['No P waves', 'Flat T, ST depression, and Prominent U wave ("you have NO pot, so you get a U!")', 'Osborn J wave', 'Sawtooth flutter waves'],
+      options: ['No P waves, with a widened QRS blending into the T wave to form a smooth sine-wave pattern', 'Flat T, ST depression, and Prominent U wave ("you have NO pot, so you get a U")', 'Osborn J wave', 'Sawtooth flutter waves'],
       answer: 1,
       diagnosis: 'Hypokalemia (K⁺ = 2.4 mmol/L)',
       explanation: 'Look at V2–V4: the ST segments sag downward, the T waves flatten drastically, and a prominent smooth upright U wave rises immediately AFTER each T wave — mimicking a dangerously prolonged QT (actually a prolonged QU interval!).',
@@ -3745,7 +3767,7 @@ Telegram: @TUCOM_AI</div>
       scenario: 'Surgical ward nurses call for sudden carpopedal spasm and perioral numbness.',
       metrics: { rate: '72 bpm', rhythm: 'Regular Sinus', axis: 'Normal', pWave: 'Normal', pr: 'Normal', qrs: 'Normal', stT: 'Strikingly LONG flat ST segment; normal narrow T wave', qt: 'Markedly prolonged QTc (>520 ms!)' },
       question: 'How does Hypocalcemia visually prolong the QT interval compared to Hypokalemia?',
-      options: ['By creating wide notched P waves', 'By stretching the flat ST segment out horizontally while leaving the T wave itself relatively normal/unchanged', 'By producing tall U waves', 'By widening the QRS >180 ms'],
+      options: ['By creating wide notched P waves', 'By stretching the flat ST segment out horizontally while leaving the T wave itself relatively normal/unchanged', 'By producing tall U waves that merge with the T wave and mimic a much longer repolarization', 'By widening the QRS >180 ms'],
       answer: 1,
       diagnosis: 'Hypocalcemia (Prolonged ST / Long QTc)',
       explanation: 'Notice the remarkably long flat highway of an ST segment stretching between the QRS and the normal-appearing T wave! (Contrast: Hypercalcemia shrinks this exact flat ST segment down to near zero!).',
@@ -3777,7 +3799,7 @@ Telegram: @TUCOM_AI</div>
       scenario: 'Brought by family for progressive lethargy and dehydration ("stones, bones, groans, psychiatric overtones").',
       metrics: { rate: '68 bpm', rhythm: 'Regular Sinus', axis: 'Normal', pWave: 'Normal', pr: 'Normal', qrs: 'Normal', stT: 'ST segment nearly ABSENT — T wave starts straight from QRS!', qt: 'Short QTc (<340 ms)' },
       question: 'Which hallmark ECG finding characterizes moderate-to-severe Hypercalcemia?',
-      options: ['Markedly prolonged QTc >540 ms', 'Shortened QT interval due to virtual disappearance of the ST segment', 'Sawtooth flutter waves', 'Prominent U waves in V3'],
+      options: ['Markedly prolonged QTc above 540 ms caused by a long, flat and stretched-out ST segment', 'Shortened QT interval due to virtual disappearance of the ST segment', 'Sawtooth flutter waves that hide the end of the T wave and distort the measured QT', 'Prominent U waves in V2–V3 that fuse with a flattened T wave and lengthen the QU span'],
       answer: 1,
       diagnosis: 'Hypercalcemia (Short QT Interval)',
       explanation: 'Notice how the T wave launches almost immediately after the J-point with barely any flat ST segment between them, compressing QTc well below 350 ms.',
@@ -3793,7 +3815,7 @@ Telegram: @TUCOM_AI</div>
       scenario: 'Telemetry alarm erupts during electrolyte replacement: rapid undulating wide rhythm with twisting peaks.',
       metrics: { rate: '200–250 bpm', rhythm: 'Irregular Wide Polymorphic', axis: 'Continuously twisting 180° around baseline', pWave: 'Absent', pr: 'Absent', qrs: 'Wide, spindle-shaped ("twisting of the points")', stT: 'Indistinguishable', qt: 'Preceded by Long QTc!' },
       question: 'What is the FIRST-LINE specific pharmacologic agent to terminate/prevent recurrent Torsades de Pointes (even if serum Mg²⁺ is normal!)?',
-      options: ['IV Amiodarone (prolongs QT further!)', 'IV Magnesium Sulfate (2 g over 1–2 min if unstable, or 10–15 min if stable)', 'IV Digoxin', 'IV Adenosine'],
+      options: ['IV Amiodarone (150 mg over 10 minutes, then a continuous maintenance infusion for 24 hours)', 'IV Magnesium Sulfate (2 g over 1–2 min if unstable, or 10–15 min if stable)', 'IV Digoxin', 'IV Adenosine'],
       answer: 1,
       diagnosis: 'Torsades de Pointes (TdP)',
       explanation: 'Classic undulating, sinusoidal "twisting of the points" where QRS amplitude swells and shrinks smoothly as the electrical axis rotates around the isoelectric line — classically triggered by R-on-T PVC on a prolonged QT baseline.',
@@ -3809,7 +3831,7 @@ Telegram: @TUCOM_AI</div>
       scenario: 'Referred from student health clinic for "unusual slurred QRS complexes" on routine ECG.',
       metrics: { rate: '78 bpm', rhythm: 'Regular Sinus', axis: 'Normal/Variable', pWave: 'Normal sinus P', pr: 'SHORT PR (<120 ms; ~92 ms)', qrs: 'Mildly wide (>110–120 ms) with slurred DELTA WAVE upstroke!', stT: 'Secondary discordant ST–T changes', qt: 'Normal' },
       question: 'Which classic triad defines Wolff-Parkinson-White (WPW) pre-excitation pattern?',
-      options: ['Long PR (>200 ms), narrow QRS, peaked T', 'Short PR (<120 ms), slurred initial QRS upstroke (Delta Wave), widened QRS (>110–120 ms)', 'Sawtooth F waves, regular 150 bpm, absent P', 'Deep Q waves in V1–V4, convex STE'],
+      options: ['Long PR (>200 ms), narrow QRS complexes with a smooth upstroke, and tall peaked T waves in the precordial leads', 'Short PR (<120 ms), slurred initial QRS upstroke (Delta Wave), widened QRS (>110–120 ms)', 'Sawtooth F waves, regular 150 bpm, absent P', 'Deep Q waves in V1–V4, convex ST elevation and reciprocal ST depression in the inferior limb leads II, III, aVF'],
       answer: 1,
       diagnosis: 'Wolff-Parkinson-White (WPW) Pre-excitation Pattern',
       explanation: 'Notice how the P wave virtually hugs the QRS (short PR <120 ms) and the initial upstroke of the R wave ramps up gradually like a ski slope — the signature DELTA wave! (Negative delta waves in inferior leads can mimic old inferior MI!).',
@@ -3825,7 +3847,7 @@ Telegram: @TUCOM_AI</div>
       scenario: 'Brought by friends after abrupt collapse in a coffee shop; monitor shows a terrifyingly fast, irregular, wide-complex tachycardia.',
       metrics: { rate: '180–250+ bpm (extreme bursts!)', rhythm: 'Irregularly Irregular', axis: 'Variable', pWave: 'Absent', pr: 'None', qrs: 'Wide, beat-to-beat changing width & morphology ("FBI"!)', stT: 'Discordant', qt: 'Variable' },
       question: 'Why are AV nodal blockers ("ABCD": Adenosine, Beta-blockers, CCBs, Digoxin) STRICTLY CONTRAINDICATED in Pre-excited AF?',
-      options: ['They cause immediate hyperkalemia', 'Blocking the AV node funnels ALL chaotic 300+ bpm atrial impulses down the rapid accessory pathway → Ventricular Fibrillation!', 'They convert AF to sinus arrest permanently', 'They lower blood glucose dangerously'],
+      options: ['They cause immediate hyperkalemia', 'Blocking the AV node funnels ALL chaotic 300+ bpm atrial impulses down the rapid accessory pathway → Ventricular Fibrillation', 'They convert atrial fibrillation straight into prolonged sinus arrest by suppressing the SA node permanently', 'They lower blood glucose dangerously'],
       answer: 1,
       diagnosis: 'Pre-Excited Atrial Fibrillation (WPW + AF — "FBI" Rhythm)',
       explanation: 'Remember the golden acronym "FBI" = Fast, Broad, Irregular! Ventricular rates approach 250–300 bpm with beat-to-beat variation in QRS width (depending on how much depolarization goes down the Bundle of Kent vs AV node).',
@@ -3841,7 +3863,7 @@ Telegram: @TUCOM_AI</div>
       scenario: 'Brought after collapsing briefly at home during an influenza illness. Physical exam unremarkable.',
       metrics: { rate: '72 bpm', rhythm: 'Regular Sinus', axis: 'Normal', pWave: 'Normal', pr: '166 ms', qrs: 'Incomplete RBBB-like in V1–V2', stT: 'Coved STE ≥2 mm descending straight into inverted T wave in V1–V2', qt: 'Normal' },
       question: 'Which autosomal dominant cardiac channelopathy causes the Type 1 "coved" ST pattern in V1–V2?',
-      options: ['CACNA1C gain-of-function', 'SCN5A loss-of-function (cardiac Na⁺ channel mutation)', 'KCNQ1 hyperkalemia defect', 'Ryanodine receptor block'],
+      options: ['CACNA1C gain-of-function (L-type calcium channel mutation)', 'SCN5A loss-of-function (cardiac Na⁺ channel mutation)', 'KCNQ1 loss-of-function (slow potassium channel mutation)', 'RYR2 gain-of-function (ryanodine calcium release mutation)'],
       answer: 1,
       diagnosis: 'Brugada Syndrome (Type 1 — High Risk of Sudden Cardiac Death)',
       explanation: 'Only Type 1 is diagnostic: ≥2 mm COVED (downsloping curved) ST-segment elevation in ≥1 right precordial lead (V1 or V2) diving seamlessly into a symmetric negative T wave. (Type 2 is saddleback and NOT diagnostic on its own!).',
@@ -3857,7 +3879,7 @@ Telegram: @TUCOM_AI</div>
       scenario: 'On oral contraceptives; presents tachypneic (RR 28/min) with clear lungs to auscultation.',
       metrics: { rate: '118 bpm', rhythm: 'Sinus Tachycardia (MOST COMMON finding!)', axis: 'Rightward shift', pWave: 'Normal', pr: '150 ms', qrs: 'Deep S in Lead I; Q wave in Lead III', stT: 'T-wave inversion in III + V1–V3 (RV strain!)', qt: 'Normal' },
       question: 'What is the MOST COMMON ECG finding in acute Pulmonary Embolism?',
-      options: ['S1Q3T3 pattern (actually only seen in ~15–25%!)', 'Sinus Tachycardia', 'Complete Heart Block', 'Diffuse ST elevation'],
+      options: ['S1Q3T3 pattern (actually only seen in ~15–25%)', 'Sinus Tachycardia', 'Complete Heart Block', 'Diffuse ST elevation'],
       answer: 1,
       diagnosis: 'Acute Pulmonary Embolism (S1Q3T3 + Anterior RV Strain)',
       explanation: 'Classic textbook findings shown here: Sinus Tachycardia (118 bpm), deep S wave in Lead I (S1), prominent Q wave + inverted T wave in Lead III (Q3T3), PLUS simultaneous T-wave inversions in V1–V3 (anterior RV strain — a powerful predictor of massive PE / right heart strain!).',
@@ -3873,7 +3895,7 @@ Telegram: @TUCOM_AI</div>
       scenario: 'Loud S4 gallop on cardiac auscultation; displaced sustained apical impulse.',
       metrics: { rate: '72 bpm', rhythm: 'Regular Sinus', axis: 'Leftward', pWave: 'May show LAE', pr: '168 ms', qrs: 'MASSIVE R in V5–V6 (24 mm) + deep S in V1–V2 (23 mm)', stT: 'Downsloping STD + asymmetric T inversion in I, aVL, V5–V6 ("strain")', qt: 'Normal' },
       question: 'According to the classic Sokolow-Lyon criteria, LVH is present when S(V1) + R(V5 or V6) equals:',
-      options: ['≥15 mm', '≥25 mm', '≥35 mm (3.5 mV)', '≥60 mm'],
+      options: ['≥15 mm (1.5 mV)', '≥25 mm (2.5 mV)', '≥35 mm (3.5 mV)', '≥60 mm (6.0 mV)'],
       answer: 2,
       diagnosis: 'Left Ventricular Hypertrophy (LVH) with Strain Pattern',
       explanation: 'Check Sokolow-Lyon right on the grid: S in V1 (~21.5 mm) + R in V5 (~24.5 mm) = 46 mm (≫ 35 mm!). Plus R in aVL > 11 mm and classic asymmetric downsloping ST depression & T-wave inversion in lateral leads (I, aVL, V5–V6) — the LV "strain" repolarization pattern.',
@@ -3889,7 +3911,7 @@ Telegram: @TUCOM_AI</div>
       scenario: 'Progressive shortness of breath and ankle swelling; loud tricuspid regurgitation murmur.',
       metrics: { rate: '82 bpm', rhythm: 'Regular Sinus', axis: 'Right Axis Deviation (+110°)', pWave: 'Often P pulmonale (RAE)', pr: '160 ms', qrs: 'Dominant tall R in V1 (>7 mm; R/S > 1) + deep S in V5–V6', stT: 'RV strain (STD + T inversion V1–V2)', qt: 'Normal' },
       question: 'Which differential diagnosis should you consider alongside RVH for a "Tall R wave in Lead V1" (R/S > 1)?',
-      options: ['Hypokalemia & Sinus Bradycardia', 'Posterior MI, RBBB, WPW (Type A), and Normal Variant in children', 'Acute Pericarditis & Hypothermia', 'High Lateral STEMI'],
+      options: ['Hypokalemia, Sinus Bradycardia, First-degree AV Block, and athletic training in young adults', 'Posterior MI, RBBB, WPW (Type A), and Normal Variant in children', 'Acute Pericarditis, Hypothermia, Hypercalcemia, and Benign Early Repolarization in young men', 'High Lateral STEMI'],
       answer: 1,
       diagnosis: 'Right Ventricular Hypertrophy (RVH) with Right Axis Deviation',
       explanation: 'Normally V1 has a tiny r and deep S because the thick LV dominates. Here the hypertrophied RV pulls the depolarization vector anteriorly and rightward: tall dominant R wave in V1 (13.5 mm, R/S ≫ 1), persistent deep S waves in V5–V6, and Right Axis Deviation (I negative, III/aVF positive)!',
@@ -3905,7 +3927,7 @@ Telegram: @TUCOM_AI</div>
       scenario: 'Found beside an empty bottle of amitriptyline 90 minutes ago; suddenly has a brief generalized tonic-clonic seizure.',
       metrics: { rate: '116 bpm', rhythm: 'Sinus Tachycardia', axis: 'Rightward terminal QRS axis', pWave: 'Normal', pr: 'Normal/mildly long', qrs: 'Widened (>100–120 ms!)', stT: 'Terminal R wave >3 mm in aVR + R/S >0.7 in aVR', qt: 'Prolonged QTc' },
       question: 'What is the SPECIFIC antidote when TCA toxicity widens QRS >100 ms or produces a terminal R wave >3 mm in aVR?',
-      options: ['IV Flumazenil', 'IV Sodium Bicarbonate (1–2 mEq/kg bolus) targeting serum pH 7.45–7.55!', 'IV Physostigmine (contraindicated!)', 'IV Amiodarone'],
+      options: ['IV Flumazenil (0.2 mg boluses, repeated until the patient wakes and the QRS narrows again)', 'IV Sodium Bicarbonate (1–2 mEq/kg bolus) targeting serum pH 7.45–7.55', 'IV Physostigmine (contraindicated)', 'IV Amiodarone'],
       answer: 1,
       diagnosis: 'Sodium-Channel Blocker / TCA Cardiotoxicity',
       explanation: 'Look straight at Lead aVR: a towering terminal R′ wave (>5 mm, far above the 3 mm threshold!) paired with QRS >100 ms and Sinus Tachycardia (anticholinergic effect). Classic predictor of seizures (QRS >100 ms) and lethal VT (QRS >160 ms)!',
@@ -3921,7 +3943,7 @@ Telegram: @TUCOM_AI</div>
       scenario: 'Routine clinic ECG shows classic concave sagging ST depressions in lateral leads.',
       metrics: { rate: '68 bpm', rhythm: 'Regular Sinus (here)', axis: 'Normal', pWave: 'Normal', pr: 'Slightly prolonged', qrs: 'Narrow', stT: 'Downsloping "scooped" ST depression (Salvador Dali mustache!)', qt: 'SHORTENED QT interval' },
       question: 'Does the classic "scooped / reverse tick" ST depression indicate Digoxin TOXICITY?',
-      options: ['Yes — stop digoxin and give Digibind immediately', 'NO — it represents normal therapeutic "Digoxin Effect" (NOT toxicity!)', 'Yes — indicates acute anterior STEMI', 'Only if the patient is younger than 40'],
+      options: ['Yes — this shows toxicity, so stop digoxin and give Digoxin-specific antibody immediately', 'NO — it represents normal therapeutic "Digoxin Effect" (NOT toxicity)', 'Yes — it indicates an acute anterior STEMI and needs urgent catheter laboratory activation', 'Only if the patient is younger than 40, when any ST scooping should be treated as toxicity'],
       answer: 1,
       diagnosis: 'Therapeutic Digoxin Effect ("Reverse Tick" / Scooped ST)',
       explanation: 'Look at V4–V6, I, and II: smooth concave downsloping "hockey-stick / reverse tick / Salvador Dali mustache" ST depression with flattened T waves and shortened QT interval.',
@@ -3937,7 +3959,7 @@ Telegram: @TUCOM_AI</div>
       scenario: 'Classic digoxin toxicity presentation combining GI symptoms, visual halos, acute renal failure, and dangerous ventricular ectopy.',
       metrics: { rate: '72 bpm (ectopic/bigeminy)', rhythm: 'AF + Ventricular Bigeminy (every other beat is a PVC)', axis: 'Variable', pWave: 'Absent — fibrillatory baseline (chronic AF)', pr: 'Not measurable', qrs: 'Alternating narrow & wide bizarre PVC', stT: 'Discordant T on PVC', qt: 'Shortened on conducted beats' },
       question: 'Which arrhythmia triad/classic feature screams Digoxin Toxicity?',
-      options: ['Sinus tachycardia + S1Q3T3', 'Increased automaticity (PVCs, atrial tachycardia, bidirectional VT) COMBINED with increased vagal AV block ("regularized AF", bradycardia)!', 'Delta waves + short PR', 'Concave diffuse STE + PR depression'],
+      options: ['Sinus tachycardia + S1Q3T3', 'Increased automaticity (PVCs, atrial tachycardia, bidirectional VT) COMBINED with increased vagal AV block ("regularized AF", bradycardia)', 'Delta waves with a short PR interval and a wide QRS, followed by runs of rapid pre-excited tachycardia through an accessory pathway', 'Concave diffuse STE + PR depression'],
       answer: 1,
       diagnosis: 'Digoxin Toxicity (Ventricular Bigeminy / Ectopy)',
       explanation: 'Digoxin toxicity uniquely causes "Too Fast + Too Slow" simultaneously: enhanced automaticity (frequent PVCs, ventricular bigeminy shown here, PAT with block, bidirectional VT) alongside AV nodal block!',
@@ -3953,7 +3975,7 @@ Telegram: @TUCOM_AI</div>
       scenario: 'Skin ice-cold to touch; shivering has stopped (typically below ~32°C).',
       metrics: { rate: '46 bpm', rhythm: 'Sinus Bradycardia', axis: 'Normal', pWave: 'Normal', pr: 'Mildly prolonged', qrs: 'Narrow + prominent positive Osborn (J) wave!', stT: 'Positive hump right at J-point (II, V3–V6)', qt: 'Prolonged QTc' },
       question: 'Below what core body temperature do Osborn (J) waves typically appear, and what happens to them during rewarming?',
-      options: ['Below 36.5°C; they get permanently bigger', 'Below ~32°C (height inversely proportional to temp); they shrink and disappear with rewarming!', 'Only above 40°C heat stroke', 'Unrelated to temperature'],
+      options: ['Below 36.5°C (height directly proportional to temp); they become permanently larger with each rewarming', 'Below ~32°C (height inversely proportional to temp); they shrink and disappear with rewarming', 'Only above 40°C heat stroke', 'They are unrelated to core temperature and remain completely unchanged throughout any rewarming therapy'],
       answer: 1,
       diagnosis: 'Moderate-to-Severe Hypothermia (Osborn J Waves)',
       explanation: 'Look right at the J-point in II, V3, V4, V5, and V6: a distinct positive "camel-hump" deflection (Osborn wave) alongside sinus bradycardia, and mild PR/QT prolongation.',
@@ -3969,7 +3991,7 @@ Telegram: @TUCOM_AI</div>
       scenario: 'Frequently misdiagnosed as Atrial Fibrillation on quick glance due to its irregular pulse!',
       metrics: { rate: '126 bpm (>100 bpm)', rhythm: 'Irregularly Irregular', axis: 'Rightward/Normal', pWave: '≥3 DISTINCT P-wave morphologies in same lead!', pr: 'Varying PR intervals', qrs: 'Narrow', stT: 'Normal', qt: 'Normal' },
       question: 'Which diagnostic feature distinguishes MAT from Atrial Fibrillation?',
-      options: ['Rate under 60 bpm', 'Presence of discrete P waves with ≥3 DIFFERENT morphologies and varying PR intervals on an isoelectric baseline (vs absent P waves in AF)', 'Wide QRS >160 ms', 'Fixed 2:1 sawtooth pattern'],
+      options: ['Rate under 60 bpm', 'Presence of discrete P waves with ≥3 DIFFERENT morphologies and varying PR intervals on an isoelectric baseline (vs absent P waves in AF)', 'Wide QRS >160 ms', 'Fixed 2:1 sawtooth pattern with identical flutter waves, a perfectly regular ventricular rate, and no isoelectric baseline'],
       answer: 1,
       diagnosis: 'Multifocal Atrial Tachycardia (MAT)',
       explanation: 'Inspect the Lead II rhythm strip closely: unlike AFib (no P waves), every QRS IS preceded by a clear P wave — and you can spot 3+ different shapes (tall peaked, normal rounded, inverted) with shifting PR intervals and chaotic R–R spacing!',
@@ -3985,7 +4007,7 @@ Telegram: @TUCOM_AI</div>
       scenario: 'Every normal sinus beat is immediately paired with a wide premature ectopic beat followed by a long pause.',
       metrics: { rate: '~72 bpm effective (pulse deficit possible!)', rhythm: 'Regularly Irregular (paired beats)', axis: 'Normal on sinus beats', pWave: 'Absent before PVCs', pr: 'Normal on sinus beats', qrs: 'Alternating Narrow Sinus + Wide Bizarre PVC (>120 ms)', stT: 'Discordant T wave on PVCs', qt: 'Normal' },
       question: 'Why do patients with PVCs classically describe a feeling of a "skipped beat followed by a heavy THUMP"?',
-      options: ['Because the heart stops for 10 seconds', 'During the full compensatory pause after the PVC, the ventricles overfill with blood — making the NEXT normal beat eject with extra force!', 'Due to acute aortic valve rupture', 'Because P waves double in height'],
+      options: ['Because the heart stops for 10 seconds', 'During the full compensatory pause after the PVC, the ventricles overfill with blood — making the NEXT normal beat eject with extra force', 'Due to brief aortic valve dysfunction during the PVC, so the following beat ejects against a sudden surge of regurgitant blood', 'Because P waves double in height'],
       answer: 1,
       diagnosis: 'Premature Ventricular Contractions (Ventricular Bigeminy)',
       explanation: 'Every second beat arrives EARLY, has NO preceding P wave, displays a wide bizarre QRS (>120 ms) with an oppositely directed T wave, and is followed by a FULL compensatory pause (R–R across the PVC equals exactly 2× normal sinus R–R).',
@@ -4001,7 +4023,7 @@ Telegram: @TUCOM_AI</div>
       scenario: 'Referred for evaluation of extreme negative deflection in inferior leads.',
       metrics: { rate: '74 bpm', rhythm: 'Regular Sinus', axis: 'Pathologic Left Axis Deviation (−45° to −90°)', pWave: 'Normal', pr: '160 ms', qrs: 'Normal/mildly wide (<120 ms); qR in I/aVL, rS in II/III/aVF', stT: 'Normal', qt: 'Normal' },
       question: 'Which diagnostic pattern defines Left Anterior Fascicular Block (LAFB)?',
-      options: ['Right Axis Deviation + S1Q3T3', 'Left Axis Deviation (−45° to −90°), small q + tall R (qR) in I & aVL, small r + deep S (rS) in II, III, aVF, QRS <120 ms', 'QRS ≥160 ms + delta wave', 'Upright T wave in aVR'],
+      options: ['Right Axis Deviation (+90° to +180°), an S wave in lead I, a Q wave with inverted T in III, and T-wave inversion in V1–V3', 'Left Axis Deviation (−45° to −90°), small q + tall R (qR) in I & aVL, small r + deep S (rS) in II, III, aVF, QRS <120 ms', 'QRS ≥160 ms + delta wave', 'Upright T wave in aVR'],
       answer: 1,
       diagnosis: 'Left Anterior Fascicular Block (LAFB / Left Anterior Hemiblock)',
       explanation: 'Look at Leads I and aVL (small q, tall R) vs Leads II, III, and aVF (tiny r, DEEP dominant S wave — note S in III > S in II!). Axis is sharply leftward (~−55°), while QRS stays strictly <120 ms.',
@@ -4017,7 +4039,7 @@ Telegram: @TUCOM_AI</div>
       scenario: 'Recovered within 20 seconds without post-ictal confusion.',
       metrics: { rate: '72 bpm', rhythm: 'Regular Sinus', axis: 'Marked Left Axis Deviation (−60°)', pWave: 'Normal', pr: '176 ms', qrs: 'Wide ≥120 ms; rSR′ in V1 + qR in I/aVL + rS in II/III/aVF', stT: 'Discordant T inversion V1–V2', qt: 'Normal' },
       question: 'Which TWO fascicles are blocked in this classic Bifascicular Block?',
-      options: ['Left Anterior & Left Posterior Fascicles', 'Right Bundle Branch (rSR′ in V1) + Left Anterior Fascicle (marked LAD, rS in II/III/aVF)', 'SA Node & AV Node', 'Both atrial pathways'],
+      options: ['Left Anterior + Left Posterior Fascicles (rSR′ is absent, with alternating left and right axis deviation)', 'Right Bundle Branch (rSR′ in V1) + Left Anterior Fascicle (marked LAD, rS in II/III/aVF)', 'SA Node & AV Node', 'Both internodal atrial pathways (broad notched P waves in II with marked PR prolongation and dropped beats)'],
       answer: 1,
       diagnosis: 'Bifascicular Block (RBBB + LAFB)',
       explanation: 'Two patterns stacked cleanly: (1) Right Bundle Branch Block in V1–V2 (rSR′ rabbit ears, slurred S in V5–V6) + (2) Left Anterior Fascicular Block in limb leads (marked LAD, I/aVL positive qR, II/III/aVF deeply negative rS). Only ONE thin fascicle (LPF) remains conducting!',
@@ -4033,7 +4055,7 @@ Telegram: @TUCOM_AI</div>
       scenario: 'Medication review shows accidental double-dosing of her rate-control pills.',
       metrics: { rate: '48 bpm (classic 40–60 bpm!)', rhythm: 'Very Regular', axis: 'Normal', pWave: 'ABSENT (buried in QRS) or inverted retrograde', pr: 'N/A (or <120 ms if before QRS)', qrs: 'Narrow (84 ms)', stT: 'Normal', qt: 'Normal' },
       question: 'Which intrinsic firing rate corresponds to the AV Junctional Escape pacemaker?',
-      options: ['60–100 bpm', '40–60 bpm (narrow QRS)', '20–40 bpm (wide QRS)', '150–250 bpm'],
+      options: ['60–100 bpm (narrow QRS)', '40–60 bpm (narrow QRS)', '20–40 bpm (wide QRS)', '150–250 bpm (wide QRS)'],
       answer: 1,
       diagnosis: 'Junctional Escape Rhythm (48 bpm)',
       explanation: 'Regular, NARROW QRS complexes marching steadily at 48 bpm with completely ABSENT P waves (atrial depolarization is hidden simultaneously inside the QRS complex).',
@@ -4049,7 +4071,7 @@ Telegram: @TUCOM_AI</div>
       scenario: 'Nurse urgently calls the cath lab team: "He went into wide-complex rhythm at 76 bpm!"',
       metrics: { rate: '76 bpm (classic 50–110 bpm — "slow VT"!)', rhythm: 'Regular Wide Complex', axis: 'Variable', pWave: 'Absent / AV dissociated', pr: 'None', qrs: 'Wide (>140–160 ms)', stT: 'Discordant T waves', qt: 'Normal' },
       question: 'In a freshly reperfused STEMI patient who is completely stable and pain-free, AIVR is typically:',
-      options: ['A lethal sign requiring immediate defibrillation', 'A benign, self-limiting REPERFUSION rhythm — simply observe without antiarrhythmics!', 'An indication for emergency pericardiocentesis', 'A sign of acute digoxin deficiency'],
+      options: ['A lethal pre-arrest rhythm requiring immediate unsynchronized defibrillation and antiarrhythmics', 'A benign, self-limiting REPERFUSION rhythm — simply observe without antiarrhythmics', 'A sign of mechanical complication that requires urgent bedside echo and emergency pericardiocentesis', 'A sign of acute digoxin deficiency'],
       answer: 1,
       diagnosis: 'Accelerated Idioventricular Rhythm (AIVR — Reperfusion Marker)',
       explanation: 'Looks just like Monomorphic VT (wide, regular, dissociated P waves, discordant T waves) EXCEPT for one huge difference: the RATE is 50–110 bpm (here 76 bpm) instead of >120–150 bpm!',
@@ -4065,7 +4087,7 @@ Telegram: @TUCOM_AI</div>
       scenario: 'Exertional dyspnea worsening slowly over 2 years; intermittent palpitations.',
       metrics: { rate: '72 bpm', rhythm: 'Regular Sinus', axis: 'Normal', pWave: 'Broad, NOTCHED ("M-shaped") P ≥120 ms in II + deep negative terminal phase in V1', pr: '170 ms', qrs: 'Narrow', stT: 'Normal', qt: 'Normal' },
       question: 'Where is the left atrial component of the P wave best recognized as a deep negative deflection?',
-      options: ['Lead aVR', 'Lead V1 (terminal negative part ≥1 mm deep and ≥40 ms wide — Morris index)', 'Lead III only', 'Lead V6'],
+      options: ['Lead aVR', 'Lead V1 (terminal negative part ≥1 mm deep and ≥40 ms wide — Morris index)', 'Lead III only', 'Lead V6 (terminal positive part at least 1 mm tall and 40 ms wide, reflecting late left atrial activation)'],
       answer: 1,
       diagnosis: 'Left Atrial Enlargement (LAE — "P Mitrale")',
       explanation: 'Look at Lead II: wide double-humped notched P wave (≥120 ms, >3 small squares) representing right atrium firing first, then delayed enlarged left atrium! In Lead V1, the negative terminal tail dips deeply (>1 mm deep × 1 mm wide) away from V1 toward the back.',
@@ -4081,7 +4103,7 @@ Telegram: @TUCOM_AI</div>
       scenario: 'Routine follow-up ECG reveals prominent spiked P waves across the inferior leads.',
       metrics: { rate: '84 bpm', rhythm: 'Regular Sinus', axis: 'Rightward/Normal', pWave: 'Tall, peaked P ≥2.5 mm in II, III, aVF (>1.5 mm positive in V1)', pr: '155 ms', qrs: 'Narrow', stT: 'Normal', qt: 'Normal' },
       question: 'What is the minimum P-wave height in Lead II that defines Right Atrial Enlargement (P pulmonale)?',
-      options: ['≥1.0 mm', '≥2.5 mm (0.25 mV)', '≥5.0 mm', '≥10 mm'],
+      options: ['≥1.0 mm (0.10 mV)', '≥2.5 mm (0.25 mV)', '≥5.0 mm (0.50 mV)', '≥10 mm (1.00 mV)'],
       answer: 1,
       diagnosis: 'Right Atrial Enlargement (RAE — "P Pulmonale")',
       explanation: 'Compare the P waves in Lead II, III, and aVF: tall, pointed, tent-like spikes exceeding 2.5 mm — towering far above normal rounded P waves — with an enlarged positive initial deflection in V1!',
@@ -4097,7 +4119,7 @@ Telegram: @TUCOM_AI</div>
       scenario: 'Patient asymptomatic; chest wall exam reveals intact left infraclavicular generator pocket.',
       metrics: { rate: '70 bpm (exact fixed lower rate limit)', rhythm: 'Regular Paced', axis: 'Left/Superior', pWave: 'Independent/absent', pr: 'None', qrs: 'Sharp vertical pacing spike → wide LBBB-like QRS (155 ms)', stT: 'Appropriately discordant', qt: 'Normal' },
       question: 'Why does a normally functioning Right Ventricular pacemaker produce a wide LBBB-like QRS pattern?',
-      options: ['Because the pacemaker lead is broken', 'Because the lead paces the RV apex first, so depolarization reaches the LV late — mimicking Left Bundle Branch Block!', 'Because of acute hyperkalemia', 'Because the battery is dead'],
+      options: ['Because the pacemaker lead is broken', 'Because the lead paces the RV apex first, so depolarization reaches the LV late — mimicking Left Bundle Branch Block', 'Because of acute hyperkalemia, which slows conduction through both ventricles whenever a device discharges, so every paced beat widens', 'Because the battery is dead'],
       answer: 1,
       diagnosis: 'Normal Ventricularly Paced Rhythm (VVI)',
       explanation: 'Sharp vertical pacing spikes precede every single wide QRS complex at an exact mechanical 70 bpm. Because pacing starts in the Right Ventricle (negative QRS in V1, II, III, aVF; positive in I, aVL), it looks like an LBBB!',
@@ -4113,7 +4135,7 @@ Telegram: @TUCOM_AI</div>
       scenario: 'Beck’s Triad (hypotension, JVD, muffled heart sounds) plus pulsus paradoxus >18 mmHg.',
       metrics: { rate: '114 bpm', rhythm: 'Sinus Tachycardia', axis: 'Normal', pWave: 'Small', pr: 'Normal', qrs: 'LOW VOLTAGE (<5 mm all limb leads) + beat-to-beat height alternation!', stT: 'Low amplitude', qt: 'Normal' },
       question: 'The ECG triad of (1) Sinus Tachycardia, (2) Low QRS Voltage, and (3) Electrical Alternans is virtually pathognomonic for:',
-      options: ['Acute Anterior STEMI', 'Large Pericardial Effusion / Cardiac Tamponade', 'Wellens Syndrome', 'Wolff-Parkinson-White'],
+      options: ['Acute Anterior STEMI complicated by frequent ventricular ectopic beats', 'Large Pericardial Effusion / Cardiac Tamponade', 'Wellens Syndrome with a critical proximal LAD stenosis and dynamic T waves', 'Wolff-Parkinson-White with intermittent conduction down the accessory path'],
       answer: 1,
       diagnosis: 'Cardiac Tamponade (Low Voltage + Electrical Alternans)',
       explanation: 'Look at the QRS height across the continuous Lead II strip: every beat alternates Tall–Short–Tall–Short ("electrical alternans") while ALL limb leads stay tiny (<5 mm)!',
@@ -4129,7 +4151,7 @@ Telegram: @TUCOM_AI</div>
       scenario: 'CT head shows extensive aneurysmal Subarachnoid Hemorrhage (SAH). Cardiology consulted for "massive ischemic T inversions".',
       metrics: { rate: '58 bpm (Cushing reflex bradycardia!)', rhythm: 'Regular Sinus', axis: 'Normal', pWave: 'Normal', pr: 'Normal', qrs: 'Narrow', stT: 'MASSIVE, deep, wide, asymmetric T-wave inversions (V2–V6, II)', qt: 'Markedly prolonged QTc (>520 ms)' },
       question: 'Which neurologic catastrophe classically produces giant deep "cerebral" T-wave inversions, bradycardia, and long QTc?',
-      options: ['Migraine with aura', 'Subarachnoid Hemorrhage (SAH) / Massive Raised Intracranial Pressure', 'Carpal tunnel syndrome', 'Bell’s palsy'],
+      options: ['Migraine with prolonged visual aura and severe one-sided throbbing headache', 'Subarachnoid Hemorrhage (SAH) / Massive Raised Intracranial Pressure', 'Carpal tunnel syndrome', 'Idiopathic peripheral facial nerve (Bell) palsy with complete hemifacial weakness'],
       answer: 1,
       diagnosis: 'Raised ICP / Subarachnoid Hemorrhage ("Cerebral T Waves")',
       explanation: 'Giant, wide, asymmetric, deeply inverted T waves across precordial leads (V2–V5) paired with dramatic QT prolongation and relative bradycardia (Cushing reflex: hypertension + bradycardia + irregular respirations!).',
@@ -4145,7 +4167,7 @@ Telegram: @TUCOM_AI</div>
       scenario: 'Physical exam shows heart sounds firmly on the LEFT chest (normal situs solitus) — no prior cardiac history.',
       metrics: { rate: '74 bpm', rhythm: 'Regular Sinus', axis: 'Right Axis Deviation', pWave: 'NEGATIVE in Lead I; POSITIVE in aVR!', pr: '160 ms', qrs: 'Inverted Lead I; normal V1→V6 R progression!', stT: 'Inverted T in Lead I; upright T in aVR', qt: 'Normal' },
       question: 'How do you IMMEDIATELY tell RA/LA Limb Lead Reversal apart from TRUE Dextrocardia?',
-      options: ['Only a chest CT can distinguish them', 'Check the precordial leads V1–V6! Lead reversal shows NORMAL R-wave progression; true Dextrocardia shows ABSENT R-wave progression (reverse progression, decreasing V1→V6)!', 'Check the PR interval', 'Check the heart rate'],
+      options: ['Only a chest CT can distinguish them, because both conditions produce identical patterns in all the limb leads and all of the precordial leads', 'Check the precordial leads V1–V6 Lead reversal shows NORMAL R-wave progression; true Dextrocardia shows ABSENT R-wave progression (reverse progression, decreasing V1→V6)', 'Check the PR interval', 'Check the heart rate'],
       answer: 1,
       diagnosis: 'Technical Artifact — Right Arm / Left Arm (RA/LA) Lead Reversal',
       explanation: 'Look at Lead I (completely upside-down: negative P, negative QRS, negative T!) and Lead aVR (completely upright!). Leads II and III have swapped places, aVR and aVL have swapped, and aVF is unchanged. Yet look at V1→V6: completely NORMAL R-wave progression! That proves the heart is on the left — just the two arm stickers were swapped!',
@@ -4164,7 +4186,7 @@ Telegram: @TUCOM_AI</div>
       options: [
         '1) PR >240 ms, 2) QTc >500 ms, 3) U wave >2 mm',
         '1) Concordant STE ≥1 mm in ≥1 lead (+QRS), 2) Concordant STD ≥1 mm in V1–V3, OR 3) Proportionally excessive discordant STE ≥1 mm AND ≥25% of preceding S wave (ST/S ≤ −0.25)',
-        '1) Normal axis, 2) Narrow QRS, 3) Peaked T waves',
+        '1) Normal frontal QRS axis, 2) QRS duration under 120 ms despite the bundle block or pacing, 3) Tall, narrow, symmetrical peaked T waves in at least 2 contiguous precordial leads',
         '1) Only discordant STE >10 mm counts'
       ],
       answer: 1,
@@ -4180,6 +4202,17 @@ Telegram: @TUCOM_AI</div>
   global.CasesData = {
     CASES: [].concat(global.CasesDataA || [], CASES_B)
   };
+
+  // Shuffle each case's answer order every time the file opens; the correct answer is spread evenly over A–D
+  const mix = a => { for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
+  const shift = Math.floor(Math.random() * 4);
+  const slots = mix(global.CasesData.CASES.map((_, i) => (i + shift) % 4));
+  global.CasesData.CASES.forEach((c, k) => {
+    const order = mix(c.options.map((_, i) => i).filter(i => i !== c.answer));
+    order.splice(slots[k], 0, c.answer);
+    c.options = order.map(i => c.options[i]);
+    c.answer = slots[k];
+  });
 })(window);
 
 
@@ -4248,7 +4281,7 @@ Telegram: @TUCOM_AI</div>
     {
       id: 7, diff: 'Easy', cat: 'PR Interval',
       q: 'What is the normal adult PR interval duration?',
-      options: ['60–100 ms', '120–200 ms (3–5 small boxes)', '220–300 ms', '350–440 ms'],
+      options: ['60–100 ms (1.5–2.5 small boxes)', '120–200 ms (3–5 small boxes)', '220–300 ms (5.5–7.5 small boxes)', '350–440 ms (about 9–11 small boxes)'],
       answer: 1,
       why: 'Normal PR is 120–200 ms (3 to 5 small squares). <120 ms suggests pre-excitation (WPW); >200 ms defines 1st-degree AV block.',
       wrongWhy: ['60–100 ms is too short (would be pre-excitation; normal QRS is 70–100 ms!).', '220–300 ms is prolonged (1st° AV block).', '350–440 ms approximates a normal QT interval!']
@@ -4256,7 +4289,7 @@ Telegram: @TUCOM_AI</div>
     {
       id: 8, diff: 'Easy', cat: 'ECG Basics',
       q: 'What is the normal upper limit for adult QRS duration?',
-      options: ['<80 ms', '<120 ms (<3 small boxes)', '<200 ms', '<450 ms'],
+      options: ['<80 ms', '<120 ms (<3 small boxes)', '<200 ms', '<450 ms (<11.25 small boxes)'],
       answer: 1,
       why: 'Normal QRS is 70–100 ms and strictly <120 ms. ≥120 ms defines a wide QRS complex (BBB, VT, hyperkalemia, TCA, WPW, paced).',
       wrongWhy: ['Normal QRS is commonly 80–100 ms, so <80 ms is too strict.', '<200 ms is the upper limit of PR, not QRS.', '<450 ms is the QTc cutoff for men.']
@@ -4274,7 +4307,7 @@ Telegram: @TUCOM_AI</div>
       id: 10, diff: 'Easy', cat: 'Identify Abnormality',
       strip: { preset: 'aflutter', hr: 150, lead: 'II', dur: 5.0 },
       q: 'Identify the classic baseline pattern seen on this Lead II rhythm strip (ventricular rate 150 bpm):',
-      options: ['Fibrillatory waves (AFib)', 'Sawtooth Flutter (F) waves (Atrial Flutter 2:1)', 'Osborn J waves', 'Delta waves'],
+      options: ['Fibrillatory waves (AFib)', 'Sawtooth Flutter (F) waves (Atrial Flutter 2:1)', 'Osborn J waves (marked Hypothermia with 2:1 conduction)', 'Delta waves'],
       answer: 1,
       why: 'Regular negative sawtooth flutter waves at 300/min with 2:1 AV conduction yield a crisp regular 150 bpm ventricular rate.',
       wrongWhy: ['AFib is irregularly irregular with chaotic flat f waves.', 'Osborn J waves occur at the end of the QRS in hypothermia.', 'Delta waves slur the initial upstroke of the QRS in WPW.']
@@ -4283,7 +4316,7 @@ Telegram: @TUCOM_AI</div>
       id: 11, diff: 'Easy', cat: 'Identify Abnormality',
       strip: { preset: 'vf', hr: 0, lead: 'II', dur: 5.5 },
       q: 'A patient is unresponsive with NO palpable pulse. Monitor displays this tracing. What is the IMMEDIATE action?',
-      options: ['IV Adenosine 6 mg', 'High-quality CPR + Immediate Unsynchronized Defibrillation', 'IV Metoprolol', 'Obtain a 12-lead ECG and observe 15 min'],
+      options: ['IV Adenosine 6 mg', 'High-quality CPR + Immediate Unsynchronized Defibrillation', 'IV Metoprolol', 'Obtain a full 12-lead ECG first, then observe on the monitor for 15 minutes'],
       answer: 1,
       why: 'Ventricular Fibrillation (chaotic waveform, no P/QRS/T) is a lethal cardiac arrest rhythm — CPR and immediate unsynchronized shock save lives!',
       wrongWhy: ['Adenosine is for stable regular SVT.', 'Metoprolol would worsen arrest.', 'Never delay defibrillation in pulseless VF!']
@@ -4334,7 +4367,7 @@ Telegram: @TUCOM_AI</div>
     {
       id: 17, diff: 'Easy', cat: 'Heart Rate',
       q: 'What is the BEST method to calculate ventricular heart rate in an IRREGULARLY irregular rhythm like Atrial Fibrillation?',
-      options: ['300 ÷ number of large boxes between one R–R', '1500 ÷ number of small boxes between one R–R', 'Count QRS complexes in 6 seconds (30 large boxes) and multiply by 10', 'Measure the PR interval'],
+      options: ['Divide 300 by the number of large boxes between any one pair of consecutive R waves', '1500 ÷ number of small boxes between one R–R', 'Count QRS complexes in 6 seconds (30 large boxes) and multiply by 10', 'Measure the PR interval'],
       answer: 2,
       why: 'Because R–R intervals change constantly, single-beat formulas fail! Counting across 6 seconds × 10 (or full 10-second strip × 6) gives the accurate average rate.',
       wrongWhy: ['Both 300 and 1500 rules assume strictly regular R–R intervals.', 'PR interval is absent in AF and does not measure HR.']
@@ -4370,7 +4403,7 @@ Telegram: @TUCOM_AI</div>
       id: 21, diff: 'Intermediate', cat: 'PR Interval',
       strip: { preset: 'av2_m2', hr: 60, lead: 'II', dur: 6.5 },
       q: 'Constant PR interval (170 ms) followed abruptly by a non-conducted P wave without warning defines:',
-      options: ['Mobitz Type I (Wenckebach)', 'Mobitz Type II AV Block (Hay Block — Infra-Hisian!)', 'Sinus Arrhythmia', 'Junctional Escape Rhythm'],
+      options: ['Mobitz Type I (Wenckebach) AV Block with a fixed ratio of P waves to QRS complexes', 'Mobitz Type II AV Block (Hay Block — Infra-Hisian)', 'Sinus Arrhythmia', 'Junctional Escape Rhythm with intermittent retrograde P waves and an AV nodal pause'],
       answer: 1,
       why: 'Mobitz II is dangerous infra-Hisian block — PR remains identical before and after the dropped QRS! High risk of progression to Complete Heart Block / asystole.',
       wrongWhy: ['Mobitz I progressively prolongs PR before dropping.', 'Sinus arrhythmia varies R–R smoothly with respiration without dropped beats.', 'Junctional escape has no conducted sinus P waves.']
@@ -4379,7 +4412,7 @@ Telegram: @TUCOM_AI</div>
       id: 22, diff: 'Intermediate', cat: 'Arrhythmia Diff',
       strip: { preset: 'av3', hr: 38, lead: 'II', dur: 7.0 },
       q: 'P waves march regularly at ~82 bpm completely INDEPENDENT of a slow escape QRS at ~38 bpm. Diagnosis?',
-      options: ['Sinus Bradycardia', 'Third-Degree (Complete) Heart Block', 'Mobitz I', 'Atrial Flutter 4:1'],
+      options: ['Marked Sinus Bradycardia with frequent sinus pauses', 'Third-Degree (Complete) Heart Block', 'Second-Degree AV Block, Mobitz Type I (Wenckebach)', 'Atrial Flutter with variable, mostly 4:1, AV block'],
       answer: 1,
       why: 'Total AV dissociation where atrial rate > ventricular rate and P waves land randomly before, inside, and after QRS complexes defines Complete (3rd°) Heart Block.',
       wrongWhy: ['Sinus bradycardia keeps 1:1 P-to-QRS conduction.', 'Mobitz I keeps conducted beats grouped with progressive PR.', 'Flutter has sawtooth F waves at 300/min, not discrete sinus P waves at 82/min.']
@@ -4405,7 +4438,7 @@ Telegram: @TUCOM_AI</div>
     {
       id: 25, diff: 'Intermediate', cat: 'Cardiac Axis',
       q: 'Lead I is POSITIVE (+), Lead aVF is NEGATIVE (−), and Lead II is NEGATIVE (−). What is the frontal QRS axis?',
-      options: ['Normal Axis (0° to +90°)', 'Pathologic Left Axis Deviation (−30° to −90°)', 'Right Axis Deviation (+90° to +180°)', 'Extreme / Northwest Axis (−90° to −180°)'],
+      options: ['Normal Frontal Plane QRS Axis (between 0° and +90°)', 'Pathologic Left Axis Deviation (−30° to −90°)', 'Right Axis Deviation (+90° to +180°)', 'Extreme or Northwest Axis Deviation (−90° to −180°)'],
       answer: 1,
       why: '"II leaves LAD" — when I is up and both II and aVF are down, the axis sits leftward of −30° (true pathologic Left Axis Deviation, e.g., LAFB).',
       wrongWhy: ['Normal requires I (+) and II/aVF (+).', 'RAD has I (−) and aVF (+).', 'Extreme axis has BOTH I (−) and aVF (−).']
@@ -4413,7 +4446,7 @@ Telegram: @TUCOM_AI</div>
     {
       id: 26, diff: 'Intermediate', cat: 'Cardiac Axis',
       q: 'Lead I is predominantly NEGATIVE (−) and Lead aVF is predominantly POSITIVE (+). Which condition classically causes this axis?',
-      options: ['Left Anterior Fascicular Block (LAFB)', 'Right Ventricular Hypertrophy (RVH) or massive PE (Right Axis Deviation!)', 'Normal left-axis shift of pregnancy', 'Hyperkalemia alone'],
+      options: ['Left Anterior Fascicular Block (LAFB) with no structural heart disease, as an isolated conduction defect', 'Right Ventricular Hypertrophy (RVH) or massive PE (Right Axis Deviation)', 'Normal left-axis shift of pregnancy', 'Hyperkalemia alone'],
       answer: 1,
       why: 'I (−) and aVF (+) defines Right Axis Deviation (+90° to +180°), caused by RVH, PE, LPFB, lateral MI, or COPD.',
       wrongWhy: ['LAFB causes Left Axis Deviation.', 'Pregnancy causes mild leftward shift.', 'Hyperkalemia widens QRS but does not classically cause isolated RAD.']
@@ -4447,7 +4480,7 @@ Telegram: @TUCOM_AI</div>
       id: 30, diff: 'Intermediate', cat: 'ST Elevation',
       strip: { preset: 'stemi_inf', hr: 68, lead: 'III', dur: 4.5 },
       q: 'Convex ST elevation in II, III, aVF with deep reciprocal ST depression in aVL indicates:',
-      options: ['Anterior STEMI', 'Acute Inferior STEMI (likely RCA if III > II!)', 'Benign Early Repolarization', 'High Lateral STEMI'],
+      options: ['Anterior STEMI with reciprocal change (likely proximal LAD)', 'Acute Inferior STEMI (likely RCA if III > II)', 'Benign Early Repolarization with concave J-point elevation', 'High Lateral STEMI (likely first diagonal branch of the LAD)'],
       answer: 1,
       why: 'STE in II, III, aVF localizes to the inferior wall; reciprocal depression in aVL strongly validates acute occlusive MI over pericarditis!',
       wrongWhy: ['Anterior STEMI elevates V1–V4.', 'BER lacks convex shape and lacks reciprocal depression in aVL.', 'High lateral elevates I & aVL and depresses III & aVF (the exact opposite!).']
@@ -4456,7 +4489,7 @@ Telegram: @TUCOM_AI</div>
       id: 31, diff: 'Intermediate', cat: 'Arrhythmia Diff',
       strip: { preset: 'svt', hr: 185, lead: 'II', dur: 4.0 },
       q: 'Sudden-onset regular narrow-complex tachycardia at 185 bpm in a stable 25-year-old woman (no visible P waves). First-line vagal/drug therapy?',
-      options: ['IV Amiodarone immediately', 'Modified Valsalva maneuver → if persistent, IV Adenosine 6 mg rapid push', 'IV Digoxin bolus', 'Defibrillation at 200 J unsynchronized'],
+      options: ['IV Amiodarone immediately', 'Modified Valsalva maneuver → if persistent, IV Adenosine 6 mg rapid push', 'IV Digoxin bolus', 'Unsynchronized defibrillation at 200 J → if persistent, repeat at 360 J and begin an Amiodarone infusion'],
       answer: 1,
       why: 'Stable paroxysmal SVT (likely AVNRT): attempt vagal maneuver (Modified Valsalva ~43% conversion!), then IV Adenosine 6 mg rapid push (+ flush) to transiently block AV nodal re-entry.',
       wrongWhy: ['Amiodarone is not first-line for stable SVT.', 'Digoxin acts far too slowly.', 'Unsynchronized shock is ONLY for pulseless VF/pVT (and stable SVT does not need cardioversion first!).']
@@ -4464,7 +4497,7 @@ Telegram: @TUCOM_AI</div>
     {
       id: 32, diff: 'Intermediate', cat: 'Arrhythmia Diff',
       q: 'How do you quickly distinguish Atrial Flutter (2:1 block) from Sinus Tachycardia on a routine ECG?',
-      options: ['Flutter rate is typically locked right around ~150 bpm with sawtooth F waves in II/III/aVF and NO flat baseline; Sinus Tachy gradually fluctuates with upright P waves', 'Sinus Tachycardia always has QRS >160 ms', 'Atrial Flutter is always <60 bpm', 'Sinus Tachycardia never exceeds 105 bpm'],
+      options: ['Flutter rate is typically locked right around ~150 bpm with sawtooth F waves in II/III/aVF and NO flat baseline; Sinus Tachy gradually fluctuates with upright P waves', 'Sinus Tachycardia always has a QRS wider than 160 ms, while Flutter stays narrow with a visible isoelectric line between F waves', 'Atrial Flutter is always <60 bpm', 'Sinus Tachycardia never exceeds 105 bpm'],
       answer: 0,
       why: 'Rule of thumb: "If the rate is stuck steadily near 150 bpm, hunt for hidden flutter waves!" Adenosine unmasks flutter waves cleanly without stopping flutter.',
       wrongWhy: ['Both have narrow QRS (<120 ms).', 'Flutter is fast (usually 150 bpm for 2:1).', 'Sinus tachycardia commonly reaches 110–150+ bpm with fever/sepsis/exercise.']
@@ -4473,7 +4506,7 @@ Telegram: @TUCOM_AI</div>
       id: 33, diff: 'Intermediate', cat: 'Identify Abnormality',
       strip: { preset: 'wpw', hr: 78, lead: 'II', dur: 4.0 },
       q: 'Short PR interval (<120 ms) + slurred initial QRS upstroke (Delta Wave) + mildly wide QRS defines:',
-      options: ['1st-Degree AV Block', 'Wolff-Parkinson-White (WPW) Syndrome', 'LBBB', 'Hyperkalemia'],
+      options: ['1st-Degree AV Block with intraventricular delay', 'Wolff-Parkinson-White (WPW) Syndrome', 'Left Bundle Branch Block (LBBB), incomplete form', 'Hyperkalemia'],
       answer: 1,
       why: 'Early ventricular activation via the accessory Bundle of Kent eliminates the AV nodal delay (short PR) and slurs the QRS takeoff (delta wave).',
       wrongWhy: ['1st° AV block has a LONG PR (>200 ms).', 'LBBB has normal PR and broad notched R in V6 without delta wave.', 'Hyperkalemia prolongs PR and peaks T waves.']
@@ -4491,7 +4524,7 @@ Telegram: @TUCOM_AI</div>
       id: 35, diff: 'Intermediate', cat: 'Identify Abnormality',
       strip: { preset: 'pe', hr: 118, lead: 'III', dur: 4.5 },
       q: 'Which constellation of findings supports Acute Pulmonary Embolism with Right Ventricular strain?',
-      options: ['Diffuse concave STE + PR depression', 'Sinus tachycardia + S1Q3T3 + T-wave inversions in V1–V3 & III', 'Delta wave + short PR', 'Scooped ST depression + short QT'],
+      options: ['Diffuse concave ST elevation + PR depression in most leads + PR elevation in aVR', 'Sinus tachycardia + S1Q3T3 + T-wave inversions in V1–V3 & III', 'Delta waves + short PR interval + broad QRS complexes across all precordial leads', 'Scooped ST depression + short QT interval + flattened T waves in the lateral leads'],
       answer: 1,
       why: 'Acute RV pressure overload generates tachycardia, rightward shift (S1Q3T3 in ~15–25%), and simultaneous inferior (III) + anterior (V1–V3) T-wave inversions!',
       wrongWhy: ['Pericarditis causes concave STE + PR depression.', 'WPW produces delta waves.', 'Digoxin effect causes scooped STD.']
@@ -4499,7 +4532,7 @@ Telegram: @TUCOM_AI</div>
     {
       id: 36, diff: 'Intermediate', cat: 'Identify Abnormality',
       q: 'Which ECG finding differentiates Digoxin EFFECT from Digoxin TOXICITY?',
-      options: ['Any ST depression automatically equals severe toxicity', 'Scooped "reverse tick" ST depression + short QT = benign therapeutic EFFECT; PVCs, regularized AF, PAT w/ block, bidirectional VT = TOXICITY', 'Peaked T waves mean low digoxin', 'Wide QTc >560 ms means digoxin effect'],
+      options: ['Any ST depression automatically equals severe toxicity', 'Scooped "reverse tick" ST depression + short QT = benign therapeutic EFFECT; PVCs, regularized AF, PAT w/ block, bidirectional VT = TOXICITY', 'Peaked T waves mean low digoxin', 'A wide QTc above 560 ms with broad T waves = therapeutic effect; a short QT with scooped ST depression in the lateral leads = TOXICITY'],
       answer: 1,
       why: 'Therapeutic digoxin commonly causes "Salvador Dali mustache" ST scooping without harm. Toxicity presents with GI symptoms, yellow halos, hyperkalemia, and arrhythmias ("too fast + too slow").',
       wrongWhy: ['Scooped ST is NOT a sign of toxicity.', 'Peaked T waves can reflect hyperkalemia (seen in acute toxicity), not low levels.', 'Digoxin SHORTENS the QT interval.']
@@ -4545,7 +4578,7 @@ Telegram: @TUCOM_AI</div>
       id: 41, diff: 'Advanced', cat: 'Arrhythmia Diff',
       strip: { preset: 'vt', hr: 172, lead: 'II', dur: 6.5 },
       q: 'In a wide-complex tachycardia (QRS 168 ms), which finding is essentially 100% diagnostic of Ventricular Tachycardia (VT)?',
-      options: ['Heart rate >150 bpm', 'AV dissociation, Capture beats (narrow sinus beat), and Fusion beats (hybrid complex)', 'Mild ST depression in V5', 'Upright P wave in II before every beat'],
+      options: ['Heart rate >150 bpm', 'AV dissociation, Capture beats (narrow sinus beat), and Fusion beats (hybrid complex)', 'Mild ST depression in V5', 'Upright P wave in lead II before every beat, with a fixed PR interval and consistent 1:1 AV conduction'],
       answer: 1,
       why: 'Capture beats, fusion beats, and AV dissociation prove independent ventricular focus firing — virtually 100% specific for VT over SVT with aberrancy!',
       wrongWhy: ['Both SVT and VT commonly exceed 150 bpm.', 'ST changes can occur in both.', '1:1 upright P waves before every QRS favor sinus/SVT.']
@@ -4554,7 +4587,7 @@ Telegram: @TUCOM_AI</div>
       id: 42, diff: 'Advanced', cat: 'ST Elevation',
       strip: { preset: 'dewinter', hr: 94, lead: 'V3', dur: 4.0 },
       q: 'In a patient with crushing chest pain: 2 mm upsloping J-point ST depression launching into tall, symmetric T waves in V2–V4 (+ 1 mm STE in aVR). Action?',
-      options: ['Treat as low-risk NSTEMI; discharge tomorrow', 'Activate Cath Lab IMMEDIATELY — De Winter T Waves (proximal LAD occlusion STEMI equivalent!)', 'Give IV Calcium Gluconate for hyperkalemia', 'Perform exercise treadmill stress test'],
+      options: ['Treat as a low-risk NSTEMI: give aspirin, repeat troponin in the morning and plan discharge the following day', 'Activate Cath Lab IMMEDIATELY — De Winter T Waves (proximal LAD occlusion STEMI equivalent)', 'Give IV Calcium Gluconate for hyperkalemia', 'Perform an urgent exercise treadmill stress test to confirm ischemia before deciding on any angiography'],
       answer: 1,
       why: 'De Winter T waves signify acute proximal LAD occlusion (~2% of anterior MIs) without classic ST elevation. Treat immediately like an Anterior STEMI!',
       wrongWhy: ['Delaying PCI for "NSTEMI" risks massive infarct.', 'Hyperkalemia T waves are narrow/pinched without upsloping J-point depression in V2–V4.', 'Stress testing an acute occlusion can cause cardiac arrest!']
@@ -4563,7 +4596,7 @@ Telegram: @TUCOM_AI</div>
       id: 43, diff: 'Advanced', cat: 'ST Elevation',
       strip: { preset: 'wellens_b', hr: 70, lead: 'V3', dur: 4.0 },
       q: 'Pain-free patient 3 hours after resolved chest pain shows deep symmetric T-wave inversions in V2–V4 with preserved R waves and NO Q waves. Best management?',
-      options: ['Exercise stress test to confirm ischemia', 'Admit on telemetry, ACS medical therapy, and URGENT coronary angiography (Wellens Type B — critical LAD!)', 'Discharge with ibuprofen', 'Cardiovert synchronously'],
+      options: ['Arrange an exercise stress test today to confirm inducible ischemia before considering any coronary angiography', 'Admit on telemetry, ACS medical therapy, and URGENT coronary angiography (Wellens Type B — critical LAD)', 'Discharge with ibuprofen', 'Cardiovert synchronously'],
       answer: 1,
       why: 'Wellens Syndrome marks transient reperfusion of a critical proximal LAD stenosis. Stress testing is strictly CONTRAINDICATED due to high risk of imminent massive MI/VF!',
       wrongWhy: ['Stress testing can kill a Wellens patient.', 'Discharging misses a ticking time bomb.', 'Cardioversion is not indicated in normal sinus rhythm.']
@@ -4572,7 +4605,7 @@ Telegram: @TUCOM_AI</div>
       id: 44, diff: 'Advanced', cat: 'ST Elevation',
       strip: { preset: 'lbbb_sgarbossa', hr: 94, lead: 'V5', dur: 4.0 },
       q: 'A patient with chronic LBBB has crushing chest pain. Lead V5 (positive QRS) shows 2.5 mm CONCORDANT ST elevation, and V1 shows discordant STE = 4.2 mm with S wave = 11.5 mm (ratio 0.37). Status?',
-      options: ['Normal LBBB expected changes — wait for troponins', 'Smith-Modified Sgarbossa POSITIVE → Activate Cath Lab immediately!', 'Negative because discordant STE is <5 mm', 'Only valid in RBBB'],
+      options: ['These are expected secondary changes of chronic LBBB — repeat troponins and ECGs before any Cath Lab decision', 'Smith-Modified Sgarbossa POSITIVE → Activate Cath Lab immediately', 'Smith-Modified Sgarbossa negative, because neither lead reaches the required 5 mm of discordant ST elevation', 'Sgarbossa cannot be applied to LBBB at all, since it was validated only for Right Bundle Branch Block tracings'],
       answer: 1,
       why: 'ANY ONE of the 3 Smith-Modified Sgarbossa rules diagnoses OMI in LBBB: concordant STE ≥1 mm, concordant STD ≥1 mm (V1–V3), OR discordant STE ≥1 mm with ST/S ≥0.25 (here 0.37!).',
       wrongWhy: ['Concordant STE in positive-QRS leads is NEVER normal in LBBB!', 'The old 5 mm absolute cutoff was replaced by the far more sensitive 25% ratio!', 'Sgarbossa applies to LBBB and ventricular paced rhythms.']
@@ -4581,7 +4614,7 @@ Telegram: @TUCOM_AI</div>
       id: 45, diff: 'Advanced', cat: 'ST Elevation',
       strip: { preset: 'lmca', hr: 112, lead: 'aVR', dur: 4.0 },
       q: 'In cardiogenic shock with chest pain: diffuse horizontal ST depression across ≥6 leads PLUS ST elevation in aVR (≥1 mm, aVR > V1) suggests:',
-      options: ['Normal variant', 'Left Main Coronary Artery (LMCA) occlusion or severe Triple-Vessel Disease', 'Benign Early Repolarization', 'Right Bundle Branch Block'],
+      options: ['Normal variant', 'Left Main Coronary Artery (LMCA) occlusion or severe Triple-Vessel Disease', 'Benign Early Repolarization', 'Right Bundle Branch Block with secondary repolarization changes across the precordial and lateral leads'],
       answer: 1,
       why: 'Global subendocardial ischemia generates an injury vector pointing straight toward the cavity lead aVR — classic warning sign of LMCA/3VD occlusion (or severe global demand ischemia).',
       wrongWhy: ['Never normal in shock.', 'BER produces concave J-point elevation in V3–V5, not diffuse STD + aVR STE.', 'RBBB produces rSR′ in V1, not aVR STE with diffuse STD.']
@@ -4590,7 +4623,7 @@ Telegram: @TUCOM_AI</div>
       id: 46, diff: 'Advanced', cat: 'Arrhythmia Diff',
       strip: { preset: 'wpw_af', hr: 195, lead: 'II', dur: 5.0 },
       q: 'A 23yo man presents with a "FBI" rhythm (Fast 220 bpm, Broad, Irregularly irregular QRS). Which drug class is FATAL here?',
-      options: ['IV Procainamide', 'AV Nodal Blockers ("ABCD": Adenosine, Beta-blockers, CCBs, Digoxin)', 'Synchronized DC Cardioversion', 'Saline flush'],
+      options: ['IV Procainamide infusion (a Class Ia sodium channel blocker that slows accessory pathway conduction)', 'AV Nodal Blockers ("ABCD": Adenosine, Beta-blockers, CCBs, Digoxin)', 'Synchronized DC Cardioversion under procedural sedation, with pads in the anterior-posterior position', 'Saline flush'],
       answer: 1,
       why: 'Pre-excited AF in WPW! Blocking the AV node shunts 100% of chaotic 300+/min atrial impulses down the rapid Bundle of Kent → instant Ventricular Fibrillation!',
       wrongWhy: ['Procainamide slows the accessory pathway (safe in stable patients!).', 'Synchronized DC cardioversion is the treatment of choice if unstable!']
@@ -4599,7 +4632,7 @@ Telegram: @TUCOM_AI</div>
       id: 47, diff: 'Advanced', cat: 'Identify Abnormality',
       strip: { preset: 'brugada', hr: 72, lead: 'V1', dur: 4.0 },
       q: 'Young man with fever 39°C and nocturnal syncope shows COVED ST elevation ≥2 mm descending into inverted T wave in V1–V2. Immediate priorities?',
-      options: ['Exercise stress test', 'Aggressively treat fever (acetaminophen), stop Na⁺-blockers, continuous telemetry, and urgent EP consult for ICD (Brugada Type 1!)', 'Give flecainide to suppress arrhythmia', 'Discharge with amoxicillin alone'],
+      options: ['Exercise stress test', 'Aggressively treat fever (acetaminophen), stop Na⁺-blockers, continuous telemetry, and urgent EP consult for ICD (Brugada Type 1)', 'Give oral flecainide to suppress ventricular arrhythmia, then arrange a routine outpatient review in six weeks once the fever has settled and syncope has not recurred', 'Discharge with amoxicillin alone'],
       answer: 1,
       why: 'Type 1 Brugada (SCN5A Na⁺-channelopathy) carries high SCD risk, unmasked by fever! Flecainide/ajmaline actually WORSEN the block (used only under controlled EP provocation!).',
       wrongWhy: ['Flecainide is a sodium-channel blocker — dangerously worsens spontaneous Type 1 Brugada!', 'Discharging untreated symptomatic Type 1 Brugada risks sudden death.']
@@ -4608,7 +4641,7 @@ Telegram: @TUCOM_AI</div>
       id: 48, diff: 'Advanced', cat: 'Identify Abnormality',
       strip: { preset: 'tca', hr: 116, lead: 'aVR', dur: 4.0 },
       q: 'Amitriptyline overdose patient has HR 116 bpm, QRS 128 ms, and a terminal R wave of 5 mm in Lead aVR. Best immediate treatment?',
-      options: ['IV Physostigmine', 'IV Sodium Bicarbonate bolus (1–2 mEq/kg) targeting serum pH 7.45–7.55', 'IV Amiodarone', 'IV Beta-blocker'],
+      options: ['IV Physostigmine (1–2 mg slow push) to reverse the anticholinergic effects and narrow the QRS', 'IV Sodium Bicarbonate bolus (1–2 mEq/kg) targeting serum pH 7.45–7.55', 'IV Amiodarone (300 mg bolus) to suppress ventricular arrhythmia and stabilize the wide QRS', 'IV Beta-blocker (metoprolol 5 mg) to control the tachycardia and reduce the QRS duration'],
       answer: 1,
       why: 'Terminal R >3 mm in aVR + QRS >100 ms predicts seizures & VT in TCA (Na⁺-channel blocker) toxicity! Alkalinization + Na⁺ load rapidly unbinds TCA and narrows the QRS.',
       wrongWhy: ['Physostigmine precipitates fatal asystole in TCA overdose.', 'Amiodarone worsens Na⁺/QT blockade.', 'Beta-blockers worsen hypotension and conduction block.']
@@ -4626,7 +4659,7 @@ Telegram: @TUCOM_AI</div>
       id: 50, diff: 'Advanced', cat: 'ST Elevation',
       strip: { preset: 'stemi_rv', hr: 56, lead: 'III', dur: 4.0 },
       q: 'Inferior STEMI patient has STE in III > II, STE in V1, elevated JVP, clear lungs, and BP 78/46 mmHg. Confirm with lead ____ and AVOID ____:',
-      options: ['V9; avoid Aspirin', 'V4R (right-sided chest); avoid Nitrates/diuretics (RV preload-dependent!)', 'aVL; avoid IV fluids', 'V6; avoid oxygen'],
+      options: ['V9 (left posterior chest); avoid Aspirin and Heparin (bleeding risk while the blood pressure is low)', 'V4R (right-sided chest); avoid Nitrates/diuretics (RV preload-dependent)', 'aVL (high lateral limb lead); avoid IV Normal Saline boluses (risk of flooding lungs that are clear)', 'V6; avoid oxygen'],
       answer: 1,
       why: 'STE III > II + STE V1 + hypotension + clear lungs = classic RV Infarction! Confirm with V4R (≥0.5 mm STE), support preload with IV fluids, and avoid nitrates!',
       wrongWhy: ['V7–V9 confirm Posterior MI.', 'Aspirin and IV saline are helpful; nitrates can cause catastrophic hypotension!']
@@ -4635,7 +4668,7 @@ Telegram: @TUCOM_AI</div>
       id: 51, diff: 'Advanced', cat: 'Arrhythmia Diff',
       strip: { preset: 'aivr', hr: 76, lead: 'II', dur: 5.5 },
       q: '10 minutes after successful RCA stenting, a pain-free stable STEMI patient develops a regular wide-complex rhythm at 76 bpm. Correct management?',
-      options: ['Immediate 200 J defibrillation', 'Reassuring REPERFUSION rhythm (AIVR) — observe on telemetry without suppressing with antiarrhythmics!', 'IV Lidocaine + Amiodarone bolus', 'Urgent pericardiocentesis'],
+      options: ['Immediate 200 J defibrillation', 'Reassuring REPERFUSION rhythm (AIVR) — observe on telemetry without suppressing with antiarrhythmics', 'IV Lidocaine plus Amiodarone bolus, then continuous infusions of both drugs until the wide complexes disappear', 'Urgent pericardiocentesis'],
       answer: 1,
       why: 'Accelerated Idioventricular Rhythm (AIVR, 50–110 bpm) is a classic benign marker of coronary reperfusion! Suppressing it can cause asystole/bradycardia.',
       wrongWhy: ['Defibrillation/antiarrhythmics are reserved for fast/unstable VT, not benign slow AIVR.']
@@ -4643,7 +4676,7 @@ Telegram: @TUCOM_AI</div>
     {
       id: 52, diff: 'Advanced', cat: 'Cardiac Axis',
       q: 'Bifascicular Block (RBBB + LAFB) presents with which combined ECG signature?',
-      options: ['Deep QS in V1 + Right Axis Deviation', 'rSR′ in V1–V2 (RBBB) + Marked Left Axis Deviation (−45° to −90°) with qR in I/aVL & rS in II/III/aVF (LAFB)', 'Narrow QRS + U waves', 'Short PR + Delta wave'],
+      options: ['Deep QS complexes in V1 + Right Axis Deviation (+90° to +180°) with rS in I/aVL and tall qR waves in II/III/aVF (LPFB)', 'rSR′ in V1–V2 (RBBB) + Marked Left Axis Deviation (−45° to −90°) with qR in I/aVL & rS in II/III/aVF (LAFB)', 'Narrow QRS + U waves', 'Short PR + Delta wave'],
       answer: 1,
       why: 'RBBB blocks the right bundle; LAFB blocks the left anterior fascicle — leaving ONLY the left posterior fascicle intact! High risk for CHB if accompanied by unexplained syncope.',
       wrongWhy: ['Deep QS in V1 is LBBB.', 'Narrow QRS rules out RBBB.', 'Short PR + delta wave is WPW.']
@@ -4652,7 +4685,7 @@ Telegram: @TUCOM_AI</div>
       id: 53, diff: 'Advanced', cat: 'Identify Abnormality',
       strip: { preset: 'lead_reversal', hr: 74, lead: 'I', dur: 4.0 },
       q: 'An asymptomatic student’s ECG shows inverted P, QRS, and T waves in Lead I and upright waves in aVR, yet NORMAL R-wave progression in V1–V6. Cause?',
-      options: ['True Dextrocardia', 'RA / LA Limb Lead Reversal (swap stickers back and repeat!)', 'Acute Lateral STEMI', 'Brugada Syndrome'],
+      options: ['True Dextrocardia with situs inversus (mirror-image heart lying in the right chest)', 'RA / LA Limb Lead Reversal (swap stickers back and repeat)', 'Acute Lateral STEMI with reciprocal T-wave changes in the inferior and aVR leads', 'Brugada Syndrome with limb-lead involvement and intermittent polarity changes'],
       answer: 1,
       why: 'Normal R-wave progression from V1→V6 proves the heart sits on the LEFT chest! Swapping RA & LA flips Lead I upside down and swaps II↔III and aVR↔aVL.',
       wrongWhy: ['True dextrocardia shows REVERSE R-wave progression (R waves shrinking across V1→V6).']
@@ -4661,7 +4694,7 @@ Telegram: @TUCOM_AI</div>
       id: 54, diff: 'Advanced', cat: 'Identify Abnormality',
       strip: { preset: 'tamponade', hr: 114, lead: 'II', dur: 5.5 },
       q: 'Cancer patient with Beck’s triad (hypotension, JVD, muffled heart sounds) shows Sinus Tachycardia, low voltage (<5 mm limb leads), and beat-to-beat QRS height alternation. Diagnosis?',
-      options: ['Acute Anterior STEMI', 'Cardiac Tamponade (Electrical Alternans)', 'Pulmonary Embolism', 'Severe Hyperkalemia'],
+      options: ['Acute Anterior STEMI complicated by cardiogenic shock and pulmonary oedema', 'Cardiac Tamponade (Electrical Alternans)', 'Pulmonary Embolism', 'Severe Hyperkalemia with widened QRS complexes and alternating T-wave height'],
       answer: 1,
       why: 'Electrical alternans occurs as the heart swings pendulum-like inside a large fluid-filled pericardial sac. Perform urgent echo & pericardiocentesis!',
       wrongWhy: ['None of STEMI, PE, or Hyperkalemia produce low voltage + pendulum electrical alternans with Beck’s triad.']
@@ -4670,7 +4703,7 @@ Telegram: @TUCOM_AI</div>
       id: 55, diff: 'Advanced', cat: 'Identify Abnormality',
       strip: { preset: 'raised_icp', hr: 58, lead: 'V3', dur: 4.5 },
       q: 'Patient with thunderclap headache & GCS 11 displays giant, deep, asymmetric T-wave inversions in V2–V5, bradycardia, and QTc 530 ms. What must be ruled out BEFORE giving anticoagulants?',
-      options: ['Acute Pericarditis', 'Subarachnoid Hemorrhage (SAH) / Raised Intracranial Pressure ("Cerebral T Waves")', 'Hypercalcemia', 'Atrial Flutter'],
+      options: ['Acute Pericarditis with a developing effusion and late-stage widespread T-wave inversion', 'Subarachnoid Hemorrhage (SAH) / Raised Intracranial Pressure ("Cerebral T Waves")', 'Hypercalcemia', 'Atrial Flutter'],
       answer: 1,
       why: 'Catecholamine surge in SAH creates "cerebral T waves" + Cushing bradycardia + long QTc. Giving heparin/antiplatelets before a head CT can be fatal!',
       wrongWhy: ['Pericarditis causes concave STE + PR depression, not giant deep inversions + Cushing bradycardia.']
@@ -6223,12 +6256,14 @@ Telegram: @TUCOM_AI</div>
             <div class="ctrl-box mt-2">
               <strong class="text-xs mono text-muted">WHY THE OTHER OPTIONS ARE INCORRECT:</strong>
               ${(() => {
-                const n = QuizData.QUIZ_QUESTIONS.indexOf(q) + 1;
+                const n = q.num;
                 /* Questions whose points do not map one-to-one to the wrong options. null = one point covering all of them. */
                 const special = { 17: ['A, B', 'D'], 19: null, 38: null, 46: ['A', 'C'], 47: ['C', 'D'], 49: null, 50: ['A', 'A, C'], 51: ['A, C'], 53: ['A'], 54: null, 55: ['A'] };
-                const keys = n in special ? special[n] : q.options.map((o, i) => 'ABCD'[i]).filter((k, i) => i !== q.answer);
+                const keys = n in special ? special[n] : ['A', 'B', 'C', 'D'].filter((k, i) => i !== q.order[q.answer]);
                 if (!keys) return `<ul class="content-list mt-1">${q.wrongWhy.map(w => `<li class="text-xs">${w}</li>`).join('')}</ul>`;
-                return `<ul class="content-list mt-1" style="list-style:none;padding-left:0;">${q.wrongWhy.map((w, i) => `<li class="text-xs" style="display:flex;gap:8px;"><strong style="flex:none;min-width:14px;">${keys[i]}.</strong><span>${w}</span></li>`).join('')}</ul>`;
+                /* keys use the original letters: translate them to the shuffled ones */
+                const rows = q.wrongWhy.map((w, i) => ({ w, k: keys[i].split(', ').map(x => 'ABCD'[q.order.indexOf('ABCD'.indexOf(x))]).sort().join(', ') })).sort((x, y) => x.k.localeCompare(y.k));
+                return `<ul class="content-list mt-1" style="list-style:none;padding-left:0;">${rows.map(({ w, k }) => `<li class="text-xs" style="display:flex;gap:8px;"><strong style="flex:none;min-width:14px;">${k}.</strong><span>${w}</span></li>`).join('')}</ul>`;
               })()}
             </div>
           ` : ''}
@@ -6399,7 +6434,7 @@ Telegram: @TUCOM_AI</div>
       b.addEventListener('click', () => { paperGain = parseInt(b.getAttribute('data-pgain'), 10); renderView(); });
     });
     const pdc = document.getElementById('paper-demo-canvas');
-    if (pdc) ECGEngine.renderSingleStrip(pdc, { preset: 'nsr', hr: 72 }, { lead: 'II', speed: paperSpeed, gain: paperGain, duration: 4.5, height: 155 });
+    if (pdc) ECGEngine.renderSingleStrip(pdc, { preset: 'nsr', hr: 72 }, { lead: 'II', speed: paperSpeed, gain: paperGain, duration: 4.5 * 25 / paperSpeed, height: 155 });
 
     const ssIn = document.getElementById('calc-ss');
     const vsIn = document.getElementById('calc-vs');
@@ -6787,7 +6822,17 @@ Telegram: @TUCOM_AI</div>
 
     const q = quiz.questions[quiz.idx];
     const qc = document.getElementById('quiz-strip-canvas');
-    if (qc && q.strip) ECGEngine.renderSingleStrip(qc, { preset: q.strip.preset, hr: q.strip.hr }, { lead: q.strip.lead, duration: q.strip.dur || 5.0, height: 160, paperMode: progress.paperMode });
+    if (qc && q.strip) {
+      // Same paper scale as Clinical Cases: 4 px/mm, 25 mm/s, 10 mm/mV (swipe if wider than the screen)
+      const pxPerMm = 4, calMm = 8, speed = 25, wrap = qc.parentElement;
+      const dur = Math.max(q.strip.dur || 5.0, (wrap.clientWidth / pxPerMm - calMm) / speed);
+      const width = (calMm + dur * speed) * pxPerMm;
+      wrap.style.overflowX = 'auto';
+      ECGEngine.renderSingleStrip(qc, { preset: q.strip.preset, hr: q.strip.hr }, { lead: q.strip.lead, duration: dur, width: width, height: 180, paperMode: progress.paperMode });
+      qc.style.width = width + 'px';
+      wrap.scrollLeft = quiz.answered ? (quiz.stripX || 0) : 0;
+      wrap.addEventListener('scroll', () => { quiz.stripX = wrap.scrollLeft; });
+    }
 
     document.getElementById('btn-quiz-quit')?.addEventListener('click', () => { quiz.active = false; quiz.finished = false; renderView(); });
     document.querySelectorAll('[data-qopt]').forEach(b => {
@@ -6839,6 +6884,15 @@ Telegram: @TUCOM_AI</div>
       [pool[i], pool[j]] = [pool[j], pool[i]];
     }
     quiz.questions = pool.slice(0, Math.min(quiz.count, pool.length));
+    // Shuffle the answer order every session; the correct answer is spread evenly over A–D
+    const mix = a => { for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
+    const shift = Math.floor(Math.random() * 4);
+    const slots = mix(quiz.questions.map((_, i) => (i + shift) % 4));
+    quiz.questions = quiz.questions.map((q, k) => {
+      const order = mix(q.options.map((_, i) => i).filter(i => i !== q.answer)); // order[new position] = original position
+      order.splice(slots[k], 0, q.answer);
+      return Object.assign({}, q, { options: order.map(i => q.options[i]), answer: slots[k], order, num: QuizData.QUIZ_QUESTIONS.indexOf(q) + 1 });
+    });
     quiz.active = true; quiz.finished = false; quiz.idx = 0; quiz.answered = false;
     quiz.selected = -1; quiz.score = 0; quiz.points = 0; quiz.streak = 0; quiz.missed = [];
     renderView(); window.scrollTo({ top: 0 });
@@ -6893,20 +6947,12 @@ Telegram: @TUCOM_AI</div>
   </script>
 
 
-<style>
-/* iPhone safe areas (home indicator, landscape notch) */
-@media (max-width:820px){
-  .mobile-header{padding-top:calc(4px + env(safe-area-inset-top,0px));padding-left:calc(14px + env(safe-area-inset-left,0px));padding-right:calc(14px + env(safe-area-inset-right,0px));}
-  .bottom-nav{height:calc(var(--bottom-nav-h) + env(safe-area-inset-bottom,0px));padding-left:calc(6px + env(safe-area-inset-left,0px));padding-right:calc(6px + env(safe-area-inset-right,0px));}
-  .main{padding-top:calc(72px + env(safe-area-inset-top,0px));padding-bottom:calc(var(--bottom-nav-h) + 28px + env(safe-area-inset-bottom,0px));padding-left:calc(14px + env(safe-area-inset-left,0px));padding-right:calc(14px + env(safe-area-inset-right,0px));}
-  .toast{bottom:calc(78px + env(safe-area-inset-bottom,0px));}
-}
-</style>
-<script>
-if ('serviceWorker' in navigator && location.protocol !== 'file:') {
-  window.addEventListener('load', function () {
-    navigator.serviceWorker.register('./sw.js').catch(function (e) { console.warn('SW', e); });
-  });
-}
-</script>
+  <script>
+    if ('serviceWorker' in navigator) {
+      window.addEventListener('load', () => {
+        navigator.serviceWorker.register('./sw.js', { scope: './' })
+          .catch((err) => console.warn('SW registration failed:', err));
+      });
+    }
+  </script>
 </body></html>
