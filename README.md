@@ -4,23 +4,7 @@
 <div align="center">
   <h1>ECG TOOLS</h1>
   <p><b>by medical tools</b></p>
-</div>
-<div align="center">
-  <h3>📸 Screenshots Gallery</h3>
-  <p>Explore the screenshots</p>
-</div>
 
-<table>
-  <tr>
-
-<tr><img width="150" height="150" alt="1001494476" src="https://github.com/user-attachments/assets/4a40fa4b-cbdd-4777-9f71-574dcf70fc9d" />
-<tr><img width="150" height="150" alt="1001494481" src="https://github.com/user-attachments/assets/d8eb77c5-fdfd-48d3-8abe-1d4d97c419e7" />
-<tr><img width="150" height="150" alt="1001494454" src="https://github.com/user-attachments/assets/b61d20ce-8c33-48a3-9fbb-2a48cfaacdad" />
-<tr><img width="150" height="150" alt="1001494461" src="https://github.com/user-attachments/assets/56e80e91-fa0a-480c-8f00-e3b99269b0ca" />
-<tr><img width="150" height="150" alt="1001494466" src="https://github.com/user-attachments/assets/677ca092-d034-4722-a716-44d685a5943b" />
-<tr><img width="150" height="150" alt="1001494449" src="https://github.com/user-attachments/assets/9416d5b8-6641-4422-b903-2e9c4b5e294a" />
-<tr>
-</table>
 
 
 An offline, single-file interactive ECG learning tool for medical students: basics, 3D leads heart, clinical cases, simulator, quiz and quick reference.
